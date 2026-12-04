@@ -1,0 +1,2042 @@
+﻿record_id,city,province,company,plant,year,quarter,generation_100million_kwh
+P00001,Shanghai,Shanghai,Shanghai Electric Power,Caojing Power Plant,2016,1,28.69
+P00002,Shanghai,Shanghai,Shanghai Electric Power,Caojing Power Plant,2016,2,19.93
+P00003,Shanghai,Shanghai,Shanghai Electric Power,Caojing Power Plant,2016,3,26.15
+P00004,Shanghai,Shanghai,Shanghai Electric Power,Caojing Power Plant,2016,4,21.98
+P00005,Shanghai,Shanghai,Shanghai Electric Power,Caojing Power Plant,2017,1,30.19
+P00006,Shanghai,Shanghai,Shanghai Electric Power,Caojing Power Plant,2017,2,17.95
+P00007,Shanghai,Shanghai,Shanghai Electric Power,Caojing Power Plant,2017,3,27.16
+P00008,Shanghai,Shanghai,Shanghai Electric Power,Caojing Power Plant,2017,4,26.32
+P00009,Shanghai,Shanghai,Shanghai Electric Power,Caojing Power Plant,2018,1,28.94
+P00010,Shanghai,Shanghai,Shanghai Electric Power,Caojing Power Plant,2018,2,23.92
+P00011,Shanghai,Shanghai,Shanghai Electric Power,Caojing Power Plant,2018,3,23.8
+P00012,Shanghai,Shanghai,Shanghai Electric Power,Caojing Power Plant,2018,4,19.6
+P00013,Shanghai,Shanghai,Shanghai Electric Power,Caojing Power Plant,2019,1,30.36
+P00014,Shanghai,Shanghai,Shanghai Electric Power,Caojing Power Plant,2019,2,15.5632
+P00015,Shanghai,Shanghai,Shanghai Electric Power,Caojing Power Plant,2019,3,22.9703
+P00016,Shanghai,Shanghai,Shanghai Electric Power,Caojing Power Plant,2019,4,24.5995
+P00017,Shanghai,Shanghai,Shanghai Electric Power,Caojing Power Plant,2020,1,25.3548
+P00018,Shanghai,Shanghai,Shanghai Electric Power,Caojing Power Plant,2020,2,20.787
+P00019,Shanghai,Shanghai,Shanghai Electric Power,Caojing Power Plant,2020,3,23.0051
+P00020,Shanghai,Shanghai,Shanghai Electric Power,Caojing Power Plant,2020,4,25.5634
+P00021,Shanghai,Shanghai,Shanghai Electric Power,Caojing Power Plant,2021,1,29.5747
+P00022,Shanghai,Shanghai,Shanghai Electric Power,Caojing Power Plant,2021,2,26.835
+P00023,Shanghai,Shanghai,Shanghai Electric Power,Caojing Power Plant,2021,3,27.4723
+P00024,Shanghai,Shanghai,Shanghai Electric Power,Caojing Power Plant,2021,4,21.568
+P02528,Zhongwei,Ningxia,Huadian Power International,Zhongning Power Plant,2011,2,12.25
+P02529,Zhongwei,Ningxia,Huadian Power International,Zhongning Power Plant,2011,3,10.85
+P02530,Zhongwei,Ningxia,Huadian Power International,Zhongning Power Plant,2011,4,10.26
+P02278,Zhongwei,Ningxia,Huadian Power International,Zhongning Power Plant,2012,1,11.3
+P02279,Zhongwei,Ningxia,Huadian Power International,Zhongning Power Plant,2012,2,8.58
+P02280,Zhongwei,Ningxia,Huadian Power International,Zhongning Power Plant,2012,3,9.43
+P02281,Zhongwei,Ningxia,Huadian Power International,Zhongning Power Plant,2012,4,10.09
+P02282,Zhongwei,Ningxia,Huadian Power International,Zhongning Power Plant,2013,1,10.8
+P02283,Zhongwei,Ningxia,Huadian Power International,Zhongning Power Plant,2013,2,10.2
+P02284,Zhongwei,Ningxia,Huadian Power International,Zhongning Power Plant,2013,3,7.9
+P02285,Zhongwei,Ningxia,Huadian Power International,Zhongning Power Plant,2013,4,12.29
+P02286,Zhongwei,Ningxia,Huadian Power International,Zhongning Power Plant,2014,1,11.56
+P02287,Zhongwei,Ningxia,Huadian Power International,Zhongning Power Plant,2014,2,10.48
+P02288,Zhongwei,Ningxia,Huadian Power International,Zhongning Power Plant,2014,3,7.54
+P02289,Zhongwei,Ningxia,Huadian Power International,Zhongning Power Plant,2014,4,11.69
+P02290,Zhongwei,Ningxia,Huadian Power International,Zhongning Power Plant,2015,1,8.64
+P02291,Zhongwei,Ningxia,Huadian Power International,Zhongning Power Plant,2015,2,9.52
+P02292,Zhongwei,Ningxia,Huadian Power International,Zhongning Power Plant,2015,3,7.92
+P02293,Zhongwei,Ningxia,Huadian Power International,Zhongning Power Plant,2015,4,9.57
+P02294,Zhongwei,Ningxia,Huadian Power International,Zhongning Power Plant,2016,1,5.37
+P02295,Zhongwei,Ningxia,Huadian Power International,Zhongning Power Plant,2016,2,9.2
+P02296,Zhongwei,Ningxia,Huadian Power International,Zhongning Power Plant,2016,3,9.32
+P02297,Zhongwei,Ningxia,Huadian Power International,Zhongning Power Plant,2016,4,9.58
+P01801,Dandong,Liaoning,Shenyang Jinshan Energy,Dandong Jinshan Power Plant,2018,3,4.73
+P01802,Dandong,Liaoning,Shenyang Jinshan Energy,Dandong Jinshan Power Plant,2018,4,7.83
+P01803,Dandong,Liaoning,Shenyang Jinshan Energy,Dandong Jinshan Power Plant,2019,1,9.63
+P01804,Dandong,Liaoning,Shenyang Jinshan Energy,Dandong Jinshan Power Plant,2019,2,5.78
+P01805,Dandong,Liaoning,Shenyang Jinshan Energy,Dandong Jinshan Power Plant,2019,3,8.11
+P01806,Dandong,Liaoning,Shenyang Jinshan Energy,Dandong Jinshan Power Plant,2019,4,7.94
+P01807,Dandong,Liaoning,Shenyang Jinshan Energy,Dandong Jinshan Power Plant,2020,1,7.25
+P01808,Dandong,Liaoning,Shenyang Jinshan Energy,Dandong Jinshan Power Plant,2020,2,6.27
+P01809,Dandong,Liaoning,Shenyang Jinshan Energy,Dandong Jinshan Power Plant,2020,3,7.12
+P03035,Ulanqab,Inner Mongolia,Beijing Jingneng Power,Daihai Power Plant,2014,1,30.01
+P03044,Ulanqab,Inner Mongolia,Beijing Jingneng Power,Daihai Power Plant,2014,2,36.17
+P03053,Ulanqab,Inner Mongolia,Beijing Jingneng Power,Daihai Power Plant,2014,3,44.52
+P03063,Ulanqab,Inner Mongolia,Beijing Jingneng Power,Daihai Power Plant,2014,4,34.08
+P03073,Ulanqab,Inner Mongolia,Beijing Jingneng Power,Daihai Power Plant,2015,1,25.47
+P03084,Ulanqab,Inner Mongolia,Beijing Jingneng Power,Daihai Power Plant,2015,2,38.63
+P03095,Ulanqab,Inner Mongolia,Beijing Jingneng Power,Daihai Power Plant,2015,3,42.71
+P03102,Ulanqab,Inner Mongolia,Beijing Jingneng Power,Daihai Power Plant,2015,4,38.85
+P03109,Ulanqab,Inner Mongolia,Beijing Jingneng Power,Daihai Power Plant,2016,1,24.89
+P03116,Ulanqab,Inner Mongolia,Beijing Jingneng Power,Daihai Power Plant,2016,2,35.18
+P03123,Ulanqab,Inner Mongolia,Beijing Jingneng Power,Daihai Power Plant,2016,3,40.64
+P03130,Ulanqab,Inner Mongolia,Beijing Jingneng Power,Daihai Power Plant,2016,4,36.85
+P03142,Ulanqab,Inner Mongolia,Beijing Jingneng Power,Daihai Power Plant,2017,1,20.82
+P03157,Ulanqab,Inner Mongolia,Beijing Jingneng Power,Daihai Power Plant,2017,2,35.92
+P03172,Ulanqab,Inner Mongolia,Beijing Jingneng Power,Daihai Power Plant,2017,3,36.87
+P03194,Ulanqab,Inner Mongolia,Beijing Jingneng Power,Daihai Power Plant,2017,4,16.72
+P03204,Ulanqab,Inner Mongolia,Beijing Jingneng Power,Daihai Power Plant,2018,1,12.7
+P03220,Ulanqab,Inner Mongolia,Beijing Jingneng Power,Daihai Power Plant,2018,2,22.46
+P03235,Ulanqab,Inner Mongolia,Beijing Jingneng Power,Daihai Power Plant,2018,3,18.88
+P02749,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2011,1,8.51
+P02750,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2011,2,10.77
+P02751,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2011,3,10.62
+P02752,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2011,4,9.29
+P01516,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2012,1,9.86
+P01517,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2012,2,9.04
+P01518,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2012,3,9.28
+P01519,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2012,4,9.03
+P01520,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2013,1,9.34
+P01521,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2013,2,8.03
+P01522,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2013,3,9.86
+P01523,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2013,4,8.88
+P01524,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2014,1,6.65
+P01525,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2014,2,9.36
+P01526,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2014,3,7.47
+P01527,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2014,4,7.86
+P01528,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2015,1,8.16
+P01529,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2015,2,5.74
+P01530,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2015,3,7.26
+P01531,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2015,4,6.79
+P01532,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2016,1,8.14
+P01533,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2016,2,3.89
+P01534,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2016,3,4.91
+P01535,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2016,4,4.14
+P01536,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2017,1,5.99
+P01537,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2017,2,5.9
+P01538,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2017,3,5.52
+P01539,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2017,4,8.65
+P01540,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2018,1,8.33
+P01541,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2018,2,4.89
+P01542,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2018,3,7.24
+P01543,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2018,4,9.99
+P01544,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2019,1,8.75
+P01545,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2019,2,5.2
+P01546,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2019,3,5.6
+P01547,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2019,4,9.83
+P01548,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2020,1,9.34
+P01549,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2020,2,5.43
+P01550,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2020,3,6.91
+P01551,Urumqi,Xinjiang,GD Power Development,Hongyanchi Power Plant,2020,4,9.44
+P00358,Yili,Xinjiang,SDIC Power Holdings,SDIC Yili Power Plant,2013,1,5.43
+P00359,Yili,Xinjiang,SDIC Power Holdings,SDIC Yili Power Plant,2013,2,6.83
+P00360,Yili,Xinjiang,SDIC Power Holdings,SDIC Yili Power Plant,2013,3,10.49
+P00361,Yili,Xinjiang,SDIC Power Holdings,SDIC Yili Power Plant,2013,4,10.69
+P00362,Yili,Xinjiang,SDIC Power Holdings,SDIC Yili Power Plant,2014,1,7.82
+P00363,Yili,Xinjiang,SDIC Power Holdings,SDIC Yili Power Plant,2014,2,9.19
+P00364,Yili,Xinjiang,SDIC Power Holdings,SDIC Yili Power Plant,2014,3,9.08
+P00365,Yili,Xinjiang,SDIC Power Holdings,SDIC Yili Power Plant,2014,4,9.45
+P00366,Yili,Xinjiang,SDIC Power Holdings,SDIC Yili Power Plant,2015,1,9.63
+P00367,Yili,Xinjiang,SDIC Power Holdings,SDIC Yili Power Plant,2015,2,6.3
+P00368,Yili,Xinjiang,SDIC Power Holdings,SDIC Yili Power Plant,2015,3,4.15
+P00369,Yili,Xinjiang,SDIC Power Holdings,SDIC Yili Power Plant,2015,4,6.1
+P00370,Yili,Xinjiang,SDIC Power Holdings,SDIC Yili Power Plant,2016,1,8.95
+P00371,Yili,Xinjiang,SDIC Power Holdings,SDIC Yili Power Plant,2016,2,2.5
+P00372,Yili,Xinjiang,SDIC Power Holdings,SDIC Yili Power Plant,2016,3,3.33
+P00373,Yili,Xinjiang,SDIC Power Holdings,SDIC Yili Power Plant,2016,4,7.06
+P00374,Yili,Xinjiang,SDIC Power Holdings,SDIC Yili Power Plant,2017,1,8.6
+P00375,Yili,Xinjiang,SDIC Power Holdings,SDIC Yili Power Plant,2017,2,4.49
+P00376,Yili,Xinjiang,SDIC Power Holdings,SDIC Yili Power Plant,2017,3,4.86
+P00377,Yili,Xinjiang,SDIC Power Holdings,SDIC Yili Power Plant,2017,4,9.08
+P00378,Yili,Xinjiang,SDIC Power Holdings,SDIC Yili Power Plant,2018,1,9.15
+P00379,Yili,Xinjiang,SDIC Power Holdings,SDIC Yili Power Plant,2018,2,4.69
+P00380,Yili,Xinjiang,SDIC Power Holdings,SDIC Yili Power Plant,2018,3,3.56
+P00381,Yili,Xinjiang,SDIC Power Holdings,SDIC Yili Power Plant,2018,4,9.03
+P00382,Yili,Xinjiang,SDIC Power Holdings,SDIC Yili Power Plant,2019,1,9.16
+P00383,Yili,Xinjiang,SDIC Power Holdings,SDIC Yili Power Plant,2019,2,4.59
+P00384,Yili,Xinjiang,SDIC Power Holdings,SDIC Yili Power Plant,2019,3,7.16
+P00385,Yili,Xinjiang,SDIC Power Holdings,SDIC Yili Power Plant,2019,4,10.25
+P03030,Foshan,Guangdong,Guangzhou Development Group,Foshan Hengyi Power Plant,2013,3,19.09
+P03025,Foshan,Guangdong,Guangzhou Development Group,Foshan Hengyi Power Plant,2013,4,16.26
+P03041,Foshan,Guangdong,Guangzhou Development Group,Foshan Hengyi Power Plant,2014,1,9.11
+P03050,Foshan,Guangdong,Guangzhou Development Group,Foshan Hengyi Power Plant,2014,2,15.44
+P03060,Foshan,Guangdong,Guangzhou Development Group,Foshan Hengyi Power Plant,2014,3,17.18
+P03070,Foshan,Guangdong,Guangzhou Development Group,Foshan Hengyi Power Plant,2014,4,14.61
+P03082,Foshan,Guangdong,Guangzhou Development Group,Foshan Hengyi Power Plant,2015,1,10.74
+P03093,Foshan,Guangdong,Guangzhou Development Group,Foshan Hengyi Power Plant,2015,2,16.56
+P00195,Jiamusi,Heilongjiang,Huadian Energy,Jiamusi Thermal Power Plant,2016,1,8.68
+P00196,Jiamusi,Heilongjiang,Huadian Energy,Jiamusi Thermal Power Plant,2016,2,4.34
+P00197,Jiamusi,Heilongjiang,Huadian Energy,Jiamusi Thermal Power Plant,2016,3,4.91
+P00198,Jiamusi,Heilongjiang,Huadian Energy,Jiamusi Thermal Power Plant,2016,4,8.17
+P00199,Jiamusi,Heilongjiang,Huadian Energy,Jiamusi Thermal Power Plant,2017,1,8.14
+P00200,Jiamusi,Heilongjiang,Huadian Energy,Jiamusi Thermal Power Plant,2017,2,1.44
+P00201,Jiamusi,Heilongjiang,Huadian Energy,Jiamusi Thermal Power Plant,2017,3,4.25
+P00202,Jiamusi,Heilongjiang,Huadian Energy,Jiamusi Thermal Power Plant,2017,4,7.14
+P00203,Jiamusi,Heilongjiang,Huadian Energy,Jiamusi Thermal Power Plant,2018,1,8.24
+P00204,Jiamusi,Heilongjiang,Huadian Energy,Jiamusi Thermal Power Plant,2018,2,5.59
+P00205,Jiamusi,Heilongjiang,Huadian Energy,Jiamusi Thermal Power Plant,2018,3,4.34
+P00206,Jiamusi,Heilongjiang,Huadian Energy,Jiamusi Thermal Power Plant,2018,4,6.39
+P00207,Jiamusi,Heilongjiang,Huadian Energy,Jiamusi Thermal Power Plant,2019,1,6.36
+P00208,Jiamusi,Heilongjiang,Huadian Energy,Jiamusi Thermal Power Plant,2019,2,5.82
+P00209,Jiamusi,Heilongjiang,Huadian Energy,Jiamusi Thermal Power Plant,2019,3,7.84
+P00210,Jiamusi,Heilongjiang,Huadian Energy,Jiamusi Thermal Power Plant,2019,4,5.5
+P00211,Jiamusi,Heilongjiang,Huadian Energy,Jiamusi Thermal Power Plant,2020,1,5.41
+P00212,Jiamusi,Heilongjiang,Huadian Energy,Jiamusi Thermal Power Plant,2020,2,6.03
+P00213,Jiamusi,Heilongjiang,Huadian Energy,Jiamusi Thermal Power Plant,2020,3,7.19
+P00634,Karamay,Xinjiang,GD Power Development,Karamay Power Plant,2014,1,4.16
+P00635,Karamay,Xinjiang,GD Power Development,Karamay Power Plant,2014,2,4.34
+P00636,Karamay,Xinjiang,GD Power Development,Karamay Power Plant,2014,3,3.86
+P00637,Karamay,Xinjiang,GD Power Development,Karamay Power Plant,2014,4,4.28
+P00638,Karamay,Xinjiang,GD Power Development,Karamay Power Plant,2015,1,5.29
+P00639,Karamay,Xinjiang,GD Power Development,Karamay Power Plant,2015,2,4.42
+P00640,Karamay,Xinjiang,GD Power Development,Karamay Power Plant,2015,3,5.25
+P00641,Karamay,Xinjiang,GD Power Development,Karamay Power Plant,2015,4,6.84
+P00642,Karamay,Xinjiang,GD Power Development,Karamay Power Plant,2016,1,4.54
+P00643,Karamay,Xinjiang,GD Power Development,Karamay Power Plant,2016,2,6.28
+P00644,Karamay,Xinjiang,GD Power Development,Karamay Power Plant,2016,3,6.71
+P00645,Karamay,Xinjiang,GD Power Development,Karamay Power Plant,2016,4,5.01
+P00646,Karamay,Xinjiang,GD Power Development,Karamay Power Plant,2017,1,4.95
+P00647,Karamay,Xinjiang,GD Power Development,Karamay Power Plant,2017,2,5.8
+P00648,Karamay,Xinjiang,GD Power Development,Karamay Power Plant,2017,3,3.06
+P00649,Karamay,Xinjiang,GD Power Development,Karamay Power Plant,2017,4,8.96
+P00650,Karamay,Xinjiang,GD Power Development,Karamay Power Plant,2018,1,8.85
+P00651,Karamay,Xinjiang,GD Power Development,Karamay Power Plant,2018,2,5.93
+P00652,Karamay,Xinjiang,GD Power Development,Karamay Power Plant,2018,3,5.11
+P00653,Karamay,Xinjiang,GD Power Development,Karamay Power Plant,2018,4,9.43
+P00654,Karamay,Xinjiang,GD Power Development,Karamay Power Plant,2019,1,9.82
+P00655,Karamay,Xinjiang,GD Power Development,Karamay Power Plant,2019,2,5.53
+P00656,Karamay,Xinjiang,GD Power Development,Karamay Power Plant,2019,3,7.62
+P00657,Karamay,Xinjiang,GD Power Development,Karamay Power Plant,2019,4,10.28
+P00658,Karamay,Xinjiang,GD Power Development,Karamay Power Plant,2020,1,10.19
+P00659,Karamay,Xinjiang,GD Power Development,Karamay Power Plant,2020,2,6.16
+P00660,Karamay,Xinjiang,GD Power Development,Karamay Power Plant,2020,3,7.71
+P00661,Karamay,Xinjiang,GD Power Development,Karamay Power Plant,2020,4,8.03
+P02442,Lu'an,Anhui,Huadian Power International,Lu'an Power Plant,2015,1,19.9
+P02443,Lu'an,Anhui,Huadian Power International,Lu'an Power Plant,2015,2,14.61
+P02444,Lu'an,Anhui,Huadian Power International,Lu'an Power Plant,2015,3,14.87
+P02445,Lu'an,Anhui,Huadian Power International,Lu'an Power Plant,2015,4,14.9
+P02446,Lu'an,Anhui,Huadian Power International,Lu'an Power Plant,2016,1,18.91
+P02447,Lu'an,Anhui,Huadian Power International,Lu'an Power Plant,2016,2,12.83
+P02448,Lu'an,Anhui,Huadian Power International,Lu'an Power Plant,2016,3,19.1
+P02449,Lu'an,Anhui,Huadian Power International,Lu'an Power Plant,2016,4,16.79
+P02450,Lu'an,Anhui,Huadian Power International,Lu'an Power Plant,2017,1,14.44
+P02451,Lu'an,Anhui,Huadian Power International,Lu'an Power Plant,2017,2,14.11
+P02452,Lu'an,Anhui,Huadian Power International,Lu'an Power Plant,2017,3,21.43
+P02453,Lu'an,Anhui,Huadian Power International,Lu'an Power Plant,2017,4,16.6
+P02454,Lu'an,Anhui,Huadian Power International,Lu'an Power Plant,2018,1,14.14
+P02455,Lu'an,Anhui,Huadian Power International,Lu'an Power Plant,2018,2,16.4
+P02456,Lu'an,Anhui,Huadian Power International,Lu'an Power Plant,2018,3,20.38
+P02457,Lu'an,Anhui,Huadian Power International,Lu'an Power Plant,2018,4,16.6
+P02458,Lu'an,Anhui,Huadian Power International,Lu'an Power Plant,2019,1,14.49
+P02459,Lu'an,Anhui,Huadian Power International,Lu'an Power Plant,2019,2,16.97
+P02460,Lu'an,Anhui,Huadian Power International,Lu'an Power Plant,2019,3,15.14
+P02461,Lu'an,Anhui,Huadian Power International,Lu'an Power Plant,2019,4,16.52
+P02462,Lu'an,Anhui,Huadian Power International,Lu'an Power Plant,2020,1,12.16
+P02463,Lu'an,Anhui,Huadian Power International,Lu'an Power Plant,2020,2,16.58
+P02464,Lu'an,Anhui,Huadian Power International,Lu'an Power Plant,2020,3,14.51
+P02465,Lu'an,Anhui,Huadian Power International,Lu'an Power Plant,2020,4,17.43
+P02466,Lu'an,Anhui,Huadian Power International,Lu'an Power Plant,2021,1,14.44
+P02467,Lu'an,Anhui,Huadian Power International,Lu'an Power Plant,2021,2,18.12
+P02468,Lu'an,Anhui,Huadian Power International,Lu'an Power Plant,2021,3,15.07
+P02469,Lu'an,Anhui,Huadian Power International,Lu'an Power Plant,2021,4,16.58
+P00490,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2013,3,1.48
+P00491,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2013,4,3.96
+P00492,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2014,1,3.87
+P00493,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2014,2,3.92
+P00494,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2014,3,3.46
+P00495,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2014,4,2.69
+P00496,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2015,1,6.84
+P00497,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2015,2,6.49
+P00498,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2015,3,5.24
+P00499,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2015,4,5.29
+P00500,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2016,1,5.7
+P00501,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2016,2,4.31
+P00502,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2016,3,5.9
+P00503,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2016,4,8.41
+P00504,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2017,1,7.72
+P00505,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2017,2,6.72
+P00506,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2017,3,4.68
+P00507,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2017,4,8.63
+P00508,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2018,1,7.61
+P00509,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2018,2,6.85
+P00510,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2018,3,5.75
+P00511,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2018,4,9.35
+P00512,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2019,1,7.32
+P00513,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2019,2,7.64
+P00514,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2019,3,5.8
+P00515,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2019,4,9.47
+P00516,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2020,1,7.31
+P00517,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2020,2,7.01
+P00518,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2020,3,4.13
+P00519,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2020,4,7.24
+P00520,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2021,1,7.54
+P00521,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2021,2,8.07
+P00522,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2021,3,5.65
+P00523,Liupanshui,Guizhou,SDIC Power Holdings,SDIC Panjiang Power Plant,2021,4,7.82
+P01576,Baotou,Inner Mongolia,GD Power Development,Salaqi Power Plant,2019,1,8.04
+P01577,Baotou,Inner Mongolia,GD Power Development,Salaqi Power Plant,2019,2,8.5
+P01578,Baotou,Inner Mongolia,GD Power Development,Salaqi Power Plant,2019,3,5.99
+P01579,Baotou,Inner Mongolia,GD Power Development,Salaqi Power Plant,2019,4,6.13
+P01580,Baotou,Inner Mongolia,GD Power Development,Salaqi Power Plant,2020,1,7.17
+P01581,Baotou,Inner Mongolia,GD Power Development,Salaqi Power Plant,2020,2,9.01
+P01582,Baotou,Inner Mongolia,GD Power Development,Salaqi Power Plant,2020,3,5.85
+P01583,Baotou,Inner Mongolia,GD Power Development,Salaqi Power Plant,2020,4,8.14
+P01584,Baotou,Inner Mongolia,GD Power Development,Salaqi Power Plant,2021,1,6.68
+P01585,Baotou,Inner Mongolia,GD Power Development,Salaqi Power Plant,2021,2,8.05
+P01586,Baotou,Inner Mongolia,GD Power Development,Salaqi Power Plant,2021,3,8.26
+P01587,Baotou,Inner Mongolia,GD Power Development,Salaqi Power Plant,2021,4,7.76
+P03034,Beijing,Beijing,Beijing Jingneng Power,Shijingshan Power Plant,2014,1,13.22
+P03043,Beijing,Beijing,Beijing Jingneng Power,Shijingshan Power Plant,2014,2,11.01
+P03052,Beijing,Beijing,Beijing Jingneng Power,Shijingshan Power Plant,2014,3,13.18
+P03062,Beijing,Beijing,Beijing Jingneng Power,Shijingshan Power Plant,2014,4,9.7
+P03072,Beijing,Beijing,Beijing Jingneng Power,Shijingshan Power Plant,2015,1,9.04
+P02985,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2009,3,6.81
+P02633,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2010,1,12.54
+P02634,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2010,2,9.17
+P02635,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2010,3,7.17
+P02636,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2010,4,6.22
+P02637,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2011,1,9.43
+P02638,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2011,2,8.91
+P02639,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2011,3,11.03
+P02640,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2011,4,11.5
+P00426,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2012,1,10.67
+P00427,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2012,2,9.07
+P00428,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2012,3,8.25
+P00429,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2012,4,7.92
+P00430,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2013,1,8.29
+P00431,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2013,2,6.81
+P00432,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2013,3,9.5
+P00433,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2013,4,6.56
+P00434,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2014,1,8.11
+P00435,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2014,2,7.5
+P00436,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2014,3,7.54
+P00437,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2014,4,5.58
+P00438,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2015,1,7.17
+P00439,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2015,2,7.55
+P00440,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2015,3,7.17
+P00441,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2015,4,3.61
+P00442,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2016,1,3.89
+P00443,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2016,2,5.24
+P00444,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2016,3,5.81
+P00445,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2016,4,4.59
+P00446,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2017,1,4.65
+P00447,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2017,2,4.86
+P00448,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2017,3,9.17
+P00449,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2017,4,10.24
+P00450,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2018,1,9.59
+P00451,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2018,2,10.62
+P00452,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2018,3,7.42
+P00453,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2018,4,11.45
+P00454,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2019,1,9.54
+P00455,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2019,2,9.39
+P00456,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2019,3,9.38
+P00457,Beihai,Guangxi,SDIC Power Holdings,SDIC Beibu Gulf Power Plant,2019,4,13.04
+P02885,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2008,1,17.65
+P02888,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2008,2,18.36
+P02891,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2008,3,18.56
+P02904,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2008,4,17.35
+P02984,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2009,3,17.48
+P02999,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2009,4,21.46
+P02520,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2010,1,14.65
+P02521,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2010,2,11.0
+P02522,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2010,3,20.76
+P02523,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2010,4,15.28
+P02524,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2011,1,17.89
+P02525,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2011,2,19.55
+P02526,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2011,3,23.05
+P02527,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2011,4,18.98
+P00155,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2012,1,12.79
+P00156,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2012,2,14.62
+P00157,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2012,3,16.82
+P00158,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2012,4,15.65
+P00159,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2013,1,12.97
+P00160,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2013,2,13.3
+P00161,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2013,3,17.34
+P00162,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2013,4,17.71
+P00163,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2014,1,16.48
+P00164,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2014,2,16.79
+P00165,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2014,3,16.89
+P00166,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2014,4,12.71
+P00167,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2015,1,13.52
+P00168,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2015,2,15.05
+P00169,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2015,3,12.67
+P00170,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2015,4,5.83
+P00171,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2016,1,6.34
+P00172,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2016,2,8.09
+P00173,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2016,3,12.65
+P00174,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2016,4,6.33
+P00175,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2017,1,8.9
+P00176,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2017,2,9.64
+P00177,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2017,3,14.52
+P00178,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2017,4,12.95
+P00179,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2018,1,14.58
+P00180,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2018,2,13.73
+P00181,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2018,3,15.64
+P00182,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2018,4,10.91
+P00183,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2019,1,11.14
+P00184,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2019,2,13.52
+P00185,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2019,3,14.69
+P00186,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2019,4,14.19
+P00187,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2020,1,11.55
+P00188,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2020,2,11.35
+P00189,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2020,3,20.73
+P00190,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2020,4,14.7
+P00191,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2021,1,13.96
+P00192,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2021,2,16.04
+P00193,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2021,3,22.34
+P00194,Xiamen,Fujian,SDIC Power Holdings,Huaxia Power Plant,2021,4,16.01
+P00754,Hefei,Anhui,GD Power Development,Hefei Lujiang Power Plant,2019,1,18.85
+P00755,Hefei,Anhui,GD Power Development,Hefei Lujiang Power Plant,2019,2,12.43
+P00756,Hefei,Anhui,GD Power Development,Hefei Lujiang Power Plant,2019,3,19.9
+P00757,Hefei,Anhui,GD Power Development,Hefei Lujiang Power Plant,2019,4,14.46
+P00758,Hefei,Anhui,GD Power Development,Hefei Lujiang Power Plant,2020,1,16.15
+P00759,Hefei,Anhui,GD Power Development,Hefei Lujiang Power Plant,2020,2,12.63
+P00760,Hefei,Anhui,GD Power Development,Hefei Lujiang Power Plant,2020,3,13.1
+P00761,Hefei,Anhui,GD Power Development,Hefei Lujiang Power Plant,2020,4,23.23
+P00762,Hefei,Anhui,GD Power Development,Hefei Lujiang Power Plant,2021,1,18.37
+P00763,Hefei,Anhui,GD Power Development,Hefei Lujiang Power Plant,2021,2,16.21
+P00764,Hefei,Anhui,GD Power Development,Hefei Lujiang Power Plant,2021,3,12.09
+P00765,Hefei,Anhui,GD Power Development,Hefei Lujiang Power Plant,2021,4,18.78
+P03186,Wuzhong,Ningxia,Shenergy,Shenergy Wuzhong Power Plant,2017,3,8.46
+P03192,Wuzhong,Ningxia,Shenergy,Shenergy Wuzhong Power Plant,2017,4,8.51
+P03218,Wuzhong,Ningxia,Shenergy,Shenergy Wuzhong Power Plant,2018,1,11.23
+P03234,Wuzhong,Ningxia,Shenergy,Shenergy Wuzhong Power Plant,2018,2,5.23
+P03249,Wuzhong,Ningxia,Shenergy,Shenergy Wuzhong Power Plant,2018,3,7.39
+P03254,Wuzhong,Ningxia,Shenergy,Shenergy Wuzhong Power Plant,2018,4,10.4
+P03259,Wuzhong,Ningxia,Shenergy,Shenergy Wuzhong Power Plant,2019,1,11.43
+P03264,Wuzhong,Ningxia,Shenergy,Shenergy Wuzhong Power Plant,2019,2,4.65
+P03269,Wuzhong,Ningxia,Shenergy,Shenergy Wuzhong Power Plant,2019,3,9.39
+P03274,Wuzhong,Ningxia,Shenergy,Shenergy Wuzhong Power Plant,2019,4,10.4
+P03279,Wuzhong,Ningxia,Shenergy,Shenergy Wuzhong Power Plant,2020,1,11.25
+P03284,Wuzhong,Ningxia,Shenergy,Shenergy Wuzhong Power Plant,2020,2,6.07
+P03289,Wuzhong,Ningxia,Shenergy,Shenergy Wuzhong Power Plant,2020,3,6.6
+P03293,Wuzhong,Ningxia,Shenergy,Shenergy Wuzhong Power Plant,2020,4,9.16
+P03298,Wuzhong,Ningxia,Shenergy,Shenergy Wuzhong Power Plant,2021,1,10.81
+P03303,Wuzhong,Ningxia,Shenergy,Shenergy Wuzhong Power Plant,2021,2,6.47
+P03308,Wuzhong,Ningxia,Shenergy,Shenergy Wuzhong Power Plant,2021,3,10.33
+P03313,Wuzhong,Ningxia,Shenergy,Shenergy Wuzhong Power Plant,2021,4,8.69
+P00766,Hulunbuir,Inner Mongolia,GD Power Development,Hulunbuir Power Plant,2019,1,13.51
+P00767,Hulunbuir,Inner Mongolia,GD Power Development,Hulunbuir Power Plant,2019,2,15.49
+P00768,Hulunbuir,Inner Mongolia,GD Power Development,Hulunbuir Power Plant,2019,3,18.45
+P00769,Hulunbuir,Inner Mongolia,GD Power Development,Hulunbuir Power Plant,2019,4,16.18
+P00770,Hulunbuir,Inner Mongolia,GD Power Development,Hulunbuir Power Plant,2020,1,14.79
+P00771,Hulunbuir,Inner Mongolia,GD Power Development,Hulunbuir Power Plant,2020,2,10.19
+P00772,Hulunbuir,Inner Mongolia,GD Power Development,Hulunbuir Power Plant,2020,3,18.39
+P00773,Hulunbuir,Inner Mongolia,GD Power Development,Hulunbuir Power Plant,2020,4,14.34
+P00774,Hulunbuir,Inner Mongolia,GD Power Development,Hulunbuir Power Plant,2021,1,15.1
+P00775,Hulunbuir,Inner Mongolia,GD Power Development,Hulunbuir Power Plant,2021,2,7.47
+P00776,Hulunbuir,Inner Mongolia,GD Power Development,Hulunbuir Power Plant,2021,3,22.15
+P00777,Hulunbuir,Inner Mongolia,GD Power Development,Hulunbuir Power Plant,2021,4,14.85
+P03150,Hohhot,Inner Mongolia,Beijing Jingneng Power,Shengle Power Plant,2017,1,4.89
+P03165,Hohhot,Inner Mongolia,Beijing Jingneng Power,Shengle Power Plant,2017,2,7.82
+P03180,Hohhot,Inner Mongolia,Beijing Jingneng Power,Shengle Power Plant,2017,3,9.88
+P03202,Hohhot,Inner Mongolia,Beijing Jingneng Power,Shengle Power Plant,2017,4,8.74
+P03212,Hohhot,Inner Mongolia,Beijing Jingneng Power,Shengle Power Plant,2018,1,9.75
+P03228,Hohhot,Inner Mongolia,Beijing Jingneng Power,Shengle Power Plant,2018,2,7.48
+P03243,Hohhot,Inner Mongolia,Beijing Jingneng Power,Shengle Power Plant,2018,3,11.4
+P00778,Hami,Xinjiang,GD Power Development,Hami Power Plant,2015,4,1.4
+P00779,Hami,Xinjiang,GD Power Development,Hami Power Plant,2016,1,12.73
+P00780,Hami,Xinjiang,GD Power Development,Hami Power Plant,2016,2,12.72
+P00781,Hami,Xinjiang,GD Power Development,Hami Power Plant,2016,3,14.36
+P00782,Hami,Xinjiang,GD Power Development,Hami Power Plant,2016,4,12.23
+P00783,Hami,Xinjiang,GD Power Development,Hami Power Plant,2017,1,14.94
+P00784,Hami,Xinjiang,GD Power Development,Hami Power Plant,2017,2,13.0
+P00785,Hami,Xinjiang,GD Power Development,Hami Power Plant,2017,3,12.7
+P00786,Hami,Xinjiang,GD Power Development,Hami Power Plant,2017,4,11.12
+P00787,Hami,Xinjiang,GD Power Development,Hami Power Plant,2018,1,13.39
+P00788,Hami,Xinjiang,GD Power Development,Hami Power Plant,2018,2,11.61
+P00789,Hami,Xinjiang,GD Power Development,Hami Power Plant,2018,3,7.8
+P00790,Hami,Xinjiang,GD Power Development,Hami Power Plant,2018,4,15.75
+P00791,Hami,Xinjiang,GD Power Development,Hami Power Plant,2019,1,13.51
+P00792,Hami,Xinjiang,GD Power Development,Hami Power Plant,2019,2,12.99
+P00793,Hami,Xinjiang,GD Power Development,Hami Power Plant,2019,3,11.13
+P00794,Hami,Xinjiang,GD Power Development,Hami Power Plant,2019,4,17.48
+P00795,Hami,Xinjiang,GD Power Development,Hami Power Plant,2020,1,12.05
+P00796,Hami,Xinjiang,GD Power Development,Hami Power Plant,2020,2,13.0
+P00797,Hami,Xinjiang,GD Power Development,Hami Power Plant,2020,3,10.03
+P00798,Hami,Xinjiang,GD Power Development,Hami Power Plant,2020,4,17.83
+P00263,Harbin,Heilongjiang,Huadian Energy,Harbin No. 3 Power Plant,2016,1,13.64
+P00264,Harbin,Heilongjiang,Huadian Energy,Harbin No. 3 Power Plant,2016,2,14.25
+P00265,Harbin,Heilongjiang,Huadian Energy,Harbin No. 3 Power Plant,2016,3,17.34
+P00266,Harbin,Heilongjiang,Huadian Energy,Harbin No. 3 Power Plant,2016,4,14.47
+P00267,Harbin,Heilongjiang,Huadian Energy,Harbin No. 3 Power Plant,2017,1,14.52
+P00268,Harbin,Heilongjiang,Huadian Energy,Harbin No. 3 Power Plant,2017,2,14.15
+P00269,Harbin,Heilongjiang,Huadian Energy,Harbin No. 3 Power Plant,2017,3,12.37
+P00270,Harbin,Heilongjiang,Huadian Energy,Harbin No. 3 Power Plant,2017,4,13.32
+P00271,Harbin,Heilongjiang,Huadian Energy,Harbin No. 3 Power Plant,2018,1,14.41
+P00272,Harbin,Heilongjiang,Huadian Energy,Harbin No. 3 Power Plant,2018,2,16.77
+P00273,Harbin,Heilongjiang,Huadian Energy,Harbin No. 3 Power Plant,2018,3,13.63
+P00274,Harbin,Heilongjiang,Huadian Energy,Harbin No. 3 Power Plant,2018,4,12.76
+P00275,Harbin,Heilongjiang,Huadian Energy,Harbin No. 3 Power Plant,2019,1,13.09
+P00276,Harbin,Heilongjiang,Huadian Energy,Harbin No. 3 Power Plant,2019,2,16.08
+P00277,Harbin,Heilongjiang,Huadian Energy,Harbin No. 3 Power Plant,2019,3,14.58
+P00278,Harbin,Heilongjiang,Huadian Energy,Harbin No. 3 Power Plant,2019,4,16.6
+P00279,Harbin,Heilongjiang,Huadian Energy,Harbin No. 3 Power Plant,2020,1,16.45
+P00280,Harbin,Heilongjiang,Huadian Energy,Harbin No. 3 Power Plant,2020,2,15.2
+P00281,Harbin,Heilongjiang,Huadian Energy,Harbin No. 3 Power Plant,2020,3,14.87
+P02892,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2008,4,16.87
+P02915,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2009,1,17.17
+P02938,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2009,2,11.93
+P02970,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2009,3,12.9
+P02986,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2009,4,18.5
+P02677,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2010,1,18.12
+P02678,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2010,2,16.44
+P02679,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2010,3,16.12
+P02680,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2010,4,15.04
+P02681,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2011,1,17.74
+P02682,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2011,2,16.13
+P02683,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2011,3,17.46
+P02684,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2011,4,19.96
+P00839,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2012,1,17.92
+P00840,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2012,2,16.75
+P00841,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2012,3,16.58
+P00842,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2012,4,19.03
+P00843,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2013,1,16.82
+P00844,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2013,2,20.02
+P00845,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2013,3,17.22
+P00846,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2013,4,17.2
+P00847,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2014,1,16.89
+P00848,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2014,2,15.07
+P00849,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2014,3,16.63
+P00850,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2014,4,19.72
+P00851,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2015,1,15.17
+P00852,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2015,2,12.75
+P00853,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2015,3,14.03
+P00854,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2015,4,14.17
+P00855,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2016,1,14.11
+P00856,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2016,2,10.94
+P00857,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2016,3,13.81
+P00858,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2016,4,13.24
+P00859,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2017,1,14.04
+P00860,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2017,2,13.0
+P00861,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2017,3,14.38
+P00862,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2017,4,13.18
+P00863,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2018,1,15.38
+P00864,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2018,2,9.12
+P00865,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2018,3,10.74
+P00866,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2018,4,7.82
+P00867,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2019,1,8.26
+P00868,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2019,2,2.81
+P00869,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2019,3,4.96
+P00870,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2019,4,8.42
+P00871,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2020,1,6.38
+P00872,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2020,2,4.96
+P00873,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2020,3,5.21
+P00874,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2020,4,9.41
+P00875,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2021,1,7.87
+P00876,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2021,2,4.47
+P00877,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2021,3,7.69
+P00878,Datong,Shanxi,GD Power Development,Datong No. 2 Power Plant,2021,4,8.1
+P02893,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2008,4,2.75
+P02916,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2009,1,2.78
+P02939,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2009,2,1.82
+P02971,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2009,3,1.91
+P02987,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2009,4,2.27
+P02693,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2010,1,2.59
+P02694,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2010,2,1.65
+P02695,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2010,3,1.97
+P02696,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2010,4,2.28
+P02697,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2011,1,2.04
+P02698,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2011,2,1.57
+P02699,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2011,3,2.16
+P02700,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2011,4,2.28
+P00940,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2012,1,2.1
+P00941,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2012,2,1.61
+P00942,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2012,3,4.84
+P00943,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2012,4,5.6
+P00944,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2013,1,9.16
+P00945,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2013,2,5.3
+P00946,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2013,3,4.44
+P00947,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2013,4,8.71
+P00948,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2014,1,9.13
+P00949,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2014,2,6.2
+P00950,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2014,3,6.97
+P00951,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2014,4,7.08
+P00952,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2015,1,8.32
+P00953,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2015,2,5.03
+P00954,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2015,3,8.89
+P00955,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2015,4,8.27
+P00956,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2016,1,9.0
+P00957,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2016,2,5.85
+P00958,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2016,3,6.28
+P00959,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2016,4,7.55
+P00960,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2017,1,9.26
+P00961,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2017,2,4.57
+P00962,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2017,3,8.47
+P00963,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2017,4,7.47
+P00964,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2018,1,7.89
+P00965,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2018,2,6.88
+P00966,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2018,3,8.58
+P00967,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2018,4,6.52
+P00968,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2019,1,7.82
+P00969,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2019,2,5.3
+P00970,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2019,3,8.48
+P00971,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2019,4,6.95
+P00972,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2020,1,7.02
+P00973,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2020,2,5.78
+P00974,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2020,3,7.51
+P00975,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2020,4,7.18
+P00976,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2021,1,7.65
+P00977,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2021,2,5.82
+P00978,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2021,3,7.2
+P00979,Dalian,Liaoning,GD Power Development,Dalian Development Zone Power Plant,2021,4,6.82
+P02625,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2010,1,16.43
+P02626,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2010,2,24.79
+P02627,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2010,3,33.67
+P02628,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2010,4,29.11
+P02629,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2011,1,26.2
+P02630,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2011,2,33.37
+P02631,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2011,3,34.06
+P02632,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2011,4,25.87
+P00386,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2012,1,26.62
+P00387,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2012,2,28.02
+P00388,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2012,3,34.01
+P00389,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2012,4,29.25
+P00390,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2013,1,25.54
+P00391,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2013,2,26.0
+P00392,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2013,3,35.6
+P00393,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2013,4,32.24
+P00394,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2014,1,25.87
+P00395,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2014,2,29.3
+P00396,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2014,3,35.06
+P00397,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2014,4,22.41
+P00398,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2015,1,17.63
+P00399,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2015,2,28.9
+P00400,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2015,3,32.39
+P00401,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2015,4,19.23
+P00402,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2016,1,16.7
+P00403,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2016,2,28.57
+P00404,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2016,3,34.41
+P00405,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2016,4,17.55
+P00406,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2017,1,18.72
+P00407,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2017,2,30.61
+P00408,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2017,3,30.83
+P00409,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2017,4,19.51
+P00410,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2018,1,23.2
+P00411,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2018,2,30.8
+P00412,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2018,3,57.87
+P00413,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2018,4,44.12
+P00414,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2019,1,40.53
+P00415,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2019,2,46.7
+P00416,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2019,3,53.06
+P00417,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2019,4,38.36
+P00418,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2020,1,32.3
+P00419,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2020,2,47.02
+P00420,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2020,3,45.27
+P00421,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2020,4,48.87
+P00422,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2021,1,40.55
+P00423,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2021,2,44.2
+P00424,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2021,3,56.45
+P00425,Tianjin,Tianjin,SDIC Power Holdings,SDIC Beijiang Power Plant,2021,4,41.34
+P02899,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2008,4,10.34
+P02923,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2009,1,15.98
+P02946,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2009,2,10.52
+P02978,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2009,3,12.61
+P02994,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2009,4,15.23
+P02657,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2010,1,14.22
+P02658,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2010,2,15.78
+P02659,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2010,3,20.11
+P02660,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2010,4,11.84
+P02661,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2011,1,21.49
+P02662,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2011,2,21.49
+P02663,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2011,3,20.2
+P02664,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2011,4,13.47
+P00674,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2012,1,17.33
+P00675,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2012,2,16.44
+P00676,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2012,3,17.08
+P00677,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2012,4,18.26
+P00678,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2013,1,17.95
+P00679,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2013,2,19.21
+P00680,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2013,3,20.32
+P00681,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2013,4,14.68
+P00682,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2014,1,17.45
+P00683,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2014,2,12.55
+P00684,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2014,3,13.46
+P00685,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2014,4,16.0
+P00686,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2015,1,15.25
+P00687,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2015,2,16.81
+P00688,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2015,3,9.78
+P00689,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2015,4,12.95
+P00690,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2016,1,13.07
+P00691,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2016,2,14.91
+P00692,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2016,3,15.32
+P00693,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2016,4,13.19
+P00694,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2017,1,11.54
+P00695,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2017,2,12.63
+P00696,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2017,3,15.64
+P00697,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2017,4,15.78
+P00698,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2018,1,4.98
+P00699,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2018,2,12.54
+P00700,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2018,3,19.78
+P00701,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2018,4,12.4
+P00702,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2019,1,10.66
+P00703,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2019,2,14.25
+P00704,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2019,3,13.71
+P00705,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2019,4,15.47
+P00706,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2020,1,9.97
+P00707,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2020,2,12.34
+P00708,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2020,3,14.33
+P00709,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2020,4,17.4
+P00710,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2021,1,17.0
+P00711,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2021,2,19.54
+P00712,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2021,3,20.09
+P00713,Ningbo,Zhejiang,GD Power Development,Beilun No. 1 Power Plant,2021,4,15.93
+P01028,Anqing,Anhui,GD Power Development,Anqing Power Plant,2019,1,34.65
+P01029,Anqing,Anhui,GD Power Development,Anqing Power Plant,2019,2,35.31
+P01030,Anqing,Anhui,GD Power Development,Anqing Power Plant,2019,3,40.82
+P01031,Anqing,Anhui,GD Power Development,Anqing Power Plant,2019,4,32.94
+P01032,Anqing,Anhui,GD Power Development,Anqing Power Plant,2020,1,26.14
+P01033,Anqing,Anhui,GD Power Development,Anqing Power Plant,2020,2,30.38
+P01034,Anqing,Anhui,GD Power Development,Anqing Power Plant,2020,3,37.69
+P01035,Anqing,Anhui,GD Power Development,Anqing Power Plant,2020,4,38.58
+P01036,Anqing,Anhui,GD Power Development,Anqing Power Plant,2021,1,37.02
+P01037,Anqing,Anhui,GD Power Development,Anqing Power Plant,2021,2,32.91
+P01038,Anqing,Anhui,GD Power Development,Anqing Power Plant,2021,3,43.15
+P01039,Anqing,Anhui,GD Power Development,Anqing Power Plant,2021,4,32.78
+P02641,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2010,1,9.76
+P02642,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2010,2,6.25
+P02643,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2010,3,9.82
+P02644,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2010,4,9.52
+P02645,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2011,1,9.13
+P02646,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2011,2,8.55
+P02647,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2011,3,10.75
+P02648,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2011,4,8.66
+P00458,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2012,1,9.67
+P00459,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2012,2,9.86
+P00460,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2012,3,10.11
+P00461,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2012,4,8.87
+P00462,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2013,1,9.44
+P00463,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2013,2,2.74
+P00464,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2013,3,11.05
+P00465,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2013,4,10.36
+P00466,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2014,1,9.65
+P00467,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2014,2,9.12
+P00468,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2014,3,8.84
+P00469,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2014,4,6.16
+P00470,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2015,1,10.22
+P00471,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2015,2,9.26
+P00472,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2015,3,11.42
+P00473,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2015,4,15.76
+P00474,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2016,1,17.33
+P00475,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2016,2,12.45
+P00476,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2016,3,14.63
+P00477,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2016,4,12.11
+P00478,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2017,1,17.94
+P00479,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2017,2,13.34
+P00480,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2017,3,14.46
+P00481,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2017,4,13.35
+P00482,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2018,1,14.67
+P00483,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2018,2,14.85
+P00484,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2018,3,13.59
+P00485,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2018,4,14.45
+P00486,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2019,1,18.59
+P00487,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2019,2,13.38
+P00488,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2019,3,12.51
+P00489,Xuancheng,Anhui,SDIC Power Holdings,SDIC Xuancheng Power Plant,2019,4,13.33
+P01072,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2014,1,8.94
+P01073,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2014,2,10.44
+P01074,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2014,3,10.31
+P01075,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2014,4,8.7
+P01076,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2015,1,8.5
+P01077,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2015,2,8.45
+P01078,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2015,3,7.44
+P01079,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2015,4,7.73
+P01080,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2016,1,8.5
+P01081,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2016,2,7.03
+P01082,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2016,3,11.26
+P01083,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2016,4,7.72
+P01084,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2017,1,8.66
+P01085,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2017,2,6.63
+P01086,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2017,3,9.1
+P01087,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2017,4,8.62
+P01088,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2018,1,9.04
+P01089,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2018,2,7.55
+P01090,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2018,3,9.76
+P01091,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2018,4,8.01
+P01092,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2019,1,8.97
+P01093,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2019,2,7.32
+P01094,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2019,3,9.57
+P01095,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2019,4,6.94
+P01096,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2020,1,7.7
+P01097,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2020,2,6.22
+P01098,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2020,3,8.11
+P01099,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2020,4,9.31
+P01100,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2021,1,8.35
+P01101,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2021,2,8.22
+P01102,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2021,3,10.92
+P01103,Suzhou,Anhui,GD Power Development,Suzhou No. 2 Power Plant,2021,4,9.65
+P01104,Suqian,Jiangsu,GD Power Development,Suqian Power Plant,2016,4,4.56
+P01105,Suqian,Jiangsu,GD Power Development,Suqian Power Plant,2017,1,4.26
+P01106,Suqian,Jiangsu,GD Power Development,Suqian Power Plant,2017,2,4.06
+P01107,Suqian,Jiangsu,GD Power Development,Suqian Power Plant,2017,3,2.88
+P01108,Suqian,Jiangsu,GD Power Development,Suqian Power Plant,2017,4,4.57
+P01109,Suqian,Jiangsu,GD Power Development,Suqian Power Plant,2018,1,3.92
+P01110,Suqian,Jiangsu,GD Power Development,Suqian Power Plant,2018,2,3.57
+P01111,Suqian,Jiangsu,GD Power Development,Suqian Power Plant,2018,3,3.31
+P01112,Suqian,Jiangsu,GD Power Development,Suqian Power Plant,2018,4,4.85
+P01113,Suqian,Jiangsu,GD Power Development,Suqian Power Plant,2019,1,10.04
+P01114,Suqian,Jiangsu,GD Power Development,Suqian Power Plant,2019,2,9.35
+P01115,Suqian,Jiangsu,GD Power Development,Suqian Power Plant,2019,3,13.81
+P01116,Suqian,Jiangsu,GD Power Development,Suqian Power Plant,2019,4,20.11
+P01117,Suqian,Jiangsu,GD Power Development,Suqian Power Plant,2020,1,16.08
+P01118,Suqian,Jiangsu,GD Power Development,Suqian Power Plant,2020,2,14.0
+P01119,Suqian,Jiangsu,GD Power Development,Suqian Power Plant,2020,3,14.96
+P01120,Suqian,Jiangsu,GD Power Development,Suqian Power Plant,2020,4,20.48
+P01121,Suqian,Jiangsu,GD Power Development,Suqian Power Plant,2021,1,17.89
+P01122,Suqian,Jiangsu,GD Power Development,Suqian Power Plant,2021,2,15.57
+P01123,Suqian,Jiangsu,GD Power Development,Suqian Power Plant,2021,3,21.68
+P01124,Suqian,Jiangsu,GD Power Development,Suqian Power Plant,2021,4,19.71
+P02709,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2011,1,18.81
+P02710,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2011,2,14.98
+P02711,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2011,3,20.2
+P02712,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2011,4,20.2
+P01125,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2012,1,21.28
+P01126,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2012,2,21.91
+P01127,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2012,3,18.33
+P01128,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2012,4,16.68
+P01129,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2013,1,14.66
+P01130,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2013,2,20.96
+P01131,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2013,3,19.12
+P01132,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2013,4,21.23
+P01133,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2014,1,18.55
+P01134,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2014,2,20.91
+P01135,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2014,3,19.72
+P01136,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2014,4,14.95
+P01137,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2015,1,18.04
+P01138,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2015,2,20.02
+P01139,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2015,3,16.07
+P01140,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2015,4,16.43
+P01141,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2016,1,19.37
+P01142,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2016,2,16.18
+P01143,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2016,3,19.61
+P01144,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2016,4,19.9
+P01145,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2017,1,19.88
+P01146,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2017,2,15.55
+P01147,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2017,3,19.15
+P01148,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2017,4,15.55
+P01149,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2018,1,17.55
+P01150,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2018,2,11.44
+P01151,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2018,3,19.87
+P01152,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2018,4,16.76
+P01153,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2019,1,17.96
+P01154,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2019,2,14.9
+P01155,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2019,3,13.73
+P01156,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2019,4,12.31
+P01157,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2020,1,12.15
+P01158,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2020,2,12.79
+P01159,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2020,3,19.71
+P01160,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2020,4,21.65
+P01161,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2021,1,18.28
+P01162,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2021,2,17.85
+P01163,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2021,3,20.57
+P01164,Changzhou,Jiangsu,GD Power Development,Changzhou Power Plant,2021,4,20.81
+P03029,Guangzhou,Guangdong,Guangzhou Development Group,Guangzhou Dongfang Power Plant,2013,3,7.5
+P03024,Guangzhou,Guangdong,Guangzhou Development Group,Guangzhou Dongfang Power Plant,2013,4,8.07
+P03040,Guangzhou,Guangdong,Guangzhou Development Group,Guangzhou Dongfang Power Plant,2014,1,3.37
+P03049,Guangzhou,Guangdong,Guangzhou Development Group,Guangzhou Dongfang Power Plant,2014,2,8.62
+P03059,Guangzhou,Guangdong,Guangzhou Development Group,Guangzhou Dongfang Power Plant,2014,3,8.8
+P03069,Guangzhou,Guangdong,Guangzhou Development Group,Guangzhou Dongfang Power Plant,2014,4,6.91
+P03081,Guangzhou,Guangdong,Guangzhou Development Group,Guangzhou Dongfang Power Plant,2015,1,6.54
+P03092,Guangzhou,Guangdong,Guangzhou Development Group,Guangzhou Dongfang Power Plant,2015,2,7.76
+P00562,Langfang,Hebei,GD Power Development,Sanhe Power Plant,2019,1,18.9
+P00563,Langfang,Hebei,GD Power Development,Sanhe Power Plant,2019,2,12.9
+P00564,Langfang,Hebei,GD Power Development,Sanhe Power Plant,2019,3,16.35
+P00565,Langfang,Hebei,GD Power Development,Sanhe Power Plant,2019,4,17.21
+P00566,Langfang,Hebei,GD Power Development,Sanhe Power Plant,2020,1,17.45
+P00567,Langfang,Hebei,GD Power Development,Sanhe Power Plant,2020,2,11.6
+P00568,Langfang,Hebei,GD Power Development,Sanhe Power Plant,2020,3,14.52
+P00569,Langfang,Hebei,GD Power Development,Sanhe Power Plant,2020,4,16.24
+P00570,Langfang,Hebei,GD Power Development,Sanhe Power Plant,2021,1,17.24
+P00571,Langfang,Hebei,GD Power Development,Sanhe Power Plant,2021,2,11.72
+P00572,Langfang,Hebei,GD Power Development,Sanhe Power Plant,2021,3,16.86
+P00573,Langfang,Hebei,GD Power Development,Sanhe Power Plant,2021,4,18.5
+P00131,Xuzhou,Jiangsu,Shanghai Electric Power,Kanshan Power Plant,2016,1,16.34
+P00132,Xuzhou,Jiangsu,Shanghai Electric Power,Kanshan Power Plant,2016,2,12.33
+P00133,Xuzhou,Jiangsu,Shanghai Electric Power,Kanshan Power Plant,2016,3,16.16
+P00134,Xuzhou,Jiangsu,Shanghai Electric Power,Kanshan Power Plant,2016,4,15.04
+P00135,Xuzhou,Jiangsu,Shanghai Electric Power,Kanshan Power Plant,2017,1,14.09
+P00136,Xuzhou,Jiangsu,Shanghai Electric Power,Kanshan Power Plant,2017,2,12.95
+P00137,Xuzhou,Jiangsu,Shanghai Electric Power,Kanshan Power Plant,2017,3,17.4
+P00138,Xuzhou,Jiangsu,Shanghai Electric Power,Kanshan Power Plant,2017,4,14.71
+P00139,Xuzhou,Jiangsu,Shanghai Electric Power,Kanshan Power Plant,2018,1,12.29
+P00140,Xuzhou,Jiangsu,Shanghai Electric Power,Kanshan Power Plant,2018,2,11.94
+P00141,Xuzhou,Jiangsu,Shanghai Electric Power,Kanshan Power Plant,2018,3,14.01
+P00142,Xuzhou,Jiangsu,Shanghai Electric Power,Kanshan Power Plant,2018,4,8.38
+P00143,Xuzhou,Jiangsu,Shanghai Electric Power,Kanshan Power Plant,2019,1,11.68
+P00144,Xuzhou,Jiangsu,Shanghai Electric Power,Kanshan Power Plant,2019,2,9.4429
+P00145,Xuzhou,Jiangsu,Shanghai Electric Power,Kanshan Power Plant,2019,3,10.7903
+P00146,Xuzhou,Jiangsu,Shanghai Electric Power,Kanshan Power Plant,2019,4,10.379
+P00147,Xuzhou,Jiangsu,Shanghai Electric Power,Kanshan Power Plant,2020,1,8.9747
+P00148,Xuzhou,Jiangsu,Shanghai Electric Power,Kanshan Power Plant,2020,2,11.3106
+P00149,Xuzhou,Jiangsu,Shanghai Electric Power,Kanshan Power Plant,2020,3,11.3766
+P00150,Xuzhou,Jiangsu,Shanghai Electric Power,Kanshan Power Plant,2020,4,9.2863
+P00151,Xuzhou,Jiangsu,Shanghai Electric Power,Kanshan Power Plant,2021,1,11.0687
+P00152,Xuzhou,Jiangsu,Shanghai Electric Power,Kanshan Power Plant,2021,2,12.5575
+P00153,Xuzhou,Jiangsu,Shanghai Electric Power,Kanshan Power Plant,2021,3,15.0196
+P00154,Xuzhou,Jiangsu,Shanghai Electric Power,Kanshan Power Plant,2021,4,14.723
+P01364,Xinzhou,Shanxi,GD Power Development,Hequ Power Plant,2019,1,4.76
+P01365,Xinzhou,Shanxi,GD Power Development,Hequ Power Plant,2019,2,10.39
+P01366,Xinzhou,Shanxi,GD Power Development,Hequ Power Plant,2019,3,11.07
+P01367,Xinzhou,Shanxi,GD Power Development,Hequ Power Plant,2019,4,8.54
+P01368,Xinzhou,Shanxi,GD Power Development,Hequ Power Plant,2020,1,6.73
+P01369,Xinzhou,Shanxi,GD Power Development,Hequ Power Plant,2020,2,10.55
+P01370,Xinzhou,Shanxi,GD Power Development,Hequ Power Plant,2020,3,9.66
+P01371,Xinzhou,Shanxi,GD Power Development,Hequ Power Plant,2020,4,7.82
+P01372,Xinzhou,Shanxi,GD Power Development,Hequ Power Plant,2021,1,5.41
+P01373,Xinzhou,Shanxi,GD Power Development,Hequ Power Plant,2021,2,10.63
+P01374,Xinzhou,Shanxi,GD Power Development,Hequ Power Plant,2021,3,12.85
+P01375,Xinzhou,Shanxi,GD Power Development,Hequ Power Plant,2021,4,9.57
+P02497,Shuozhou,Shanxi,Huadian Power International,Shuozhou Power Plant,2016,1,4.5
+P02498,Shuozhou,Shanxi,Huadian Power International,Shuozhou Power Plant,2016,2,4.43
+P02499,Shuozhou,Shanxi,Huadian Power International,Shuozhou Power Plant,2016,3,5.34
+P02500,Shuozhou,Shanxi,Huadian Power International,Shuozhou Power Plant,2016,4,6.9
+P02501,Shuozhou,Shanxi,Huadian Power International,Shuozhou Power Plant,2017,1,5.95
+P02502,Shuozhou,Shanxi,Huadian Power International,Shuozhou Power Plant,2017,2,8.34
+P02503,Shuozhou,Shanxi,Huadian Power International,Shuozhou Power Plant,2017,3,3.54
+P02504,Shuozhou,Shanxi,Huadian Power International,Shuozhou Power Plant,2017,4,6.67
+P02505,Shuozhou,Shanxi,Huadian Power International,Shuozhou Power Plant,2018,1,8.96
+P02506,Shuozhou,Shanxi,Huadian Power International,Shuozhou Power Plant,2018,2,7.88
+P02507,Shuozhou,Shanxi,Huadian Power International,Shuozhou Power Plant,2018,3,8.9
+P02508,Shuozhou,Shanxi,Huadian Power International,Shuozhou Power Plant,2019,1,9.32
+P02509,Shuozhou,Shanxi,Huadian Power International,Shuozhou Power Plant,2019,2,8.3
+P02510,Shuozhou,Shanxi,Huadian Power International,Shuozhou Power Plant,2019,3,8.15
+P02511,Shuozhou,Shanxi,Huadian Power International,Shuozhou Power Plant,2019,4,8.66
+P02512,Shuozhou,Shanxi,Huadian Power International,Shuozhou Power Plant,2020,1,8.41
+P02513,Shuozhou,Shanxi,Huadian Power International,Shuozhou Power Plant,2020,2,7.5
+P02514,Shuozhou,Shanxi,Huadian Power International,Shuozhou Power Plant,2020,3,6.74
+P02515,Shuozhou,Shanxi,Huadian Power International,Shuozhou Power Plant,2020,4,8.99
+P02516,Shuozhou,Shanxi,Huadian Power International,Shuozhou Power Plant,2021,1,9.05
+P02517,Shuozhou,Shanxi,Huadian Power International,Shuozhou Power Plant,2021,2,4.51
+P02518,Shuozhou,Shanxi,Huadian Power International,Shuozhou Power Plant,2021,3,7.83
+P02519,Shuozhou,Shanxi,Huadian Power International,Shuozhou Power Plant,2021,4,6.66
+P01259,Chaoyang,Liaoning,GD Power Development,Chaoyang Power Plant,2018,4,12.72
+P01260,Chaoyang,Liaoning,GD Power Development,Chaoyang Power Plant,2019,1,6.93
+P01261,Chaoyang,Liaoning,GD Power Development,Chaoyang Power Plant,2019,2,3.47
+P01262,Chaoyang,Liaoning,GD Power Development,Chaoyang Power Plant,2019,3,5.5
+P01263,Chaoyang,Liaoning,GD Power Development,Chaoyang Power Plant,2019,4,7.14
+P01264,Chaoyang,Liaoning,GD Power Development,Chaoyang Power Plant,2020,1,7.63
+P01265,Chaoyang,Liaoning,GD Power Development,Chaoyang Power Plant,2020,2,4.6
+P01266,Chaoyang,Liaoning,GD Power Development,Chaoyang Power Plant,2020,3,6.83
+P01267,Chaoyang,Liaoning,GD Power Development,Chaoyang Power Plant,2020,4,7.77
+P01268,Chaoyang,Liaoning,GD Power Development,Chaoyang Power Plant,2021,1,7.62
+P01269,Chaoyang,Liaoning,GD Power Development,Chaoyang Power Plant,2021,2,7.86
+P01270,Chaoyang,Liaoning,GD Power Development,Chaoyang Power Plant,2021,3,8.96
+P01271,Chaoyang,Liaoning,GD Power Development,Chaoyang Power Plant,2021,4,6.99
+P02912,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2008,4,13.33
+P02935,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2009,1,11.86
+P02958,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2009,2,14.06
+P02968,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2009,3,10.72
+P03007,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2009,4,12.59
+P02555,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2010,1,14.07
+P02556,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2010,2,13.76
+P02557,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2010,3,13.27
+P02558,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2010,4,14.5
+P02559,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2011,1,12.98
+P02560,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2011,2,12.42
+P02561,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2011,3,14.13
+P02562,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2011,4,15.07
+P02122,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2012,1,14.5
+P02123,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2012,2,12.13
+P02124,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2012,3,12.71
+P02125,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2012,4,13.06
+P02126,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2013,1,12.1
+P02127,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2013,2,11.3
+P02128,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2013,3,13.8
+P02129,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2013,4,14.66
+P02130,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2014,1,13.72
+P02131,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2014,2,11.83
+P02132,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2014,3,15.75
+P02133,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2014,4,12.95
+P02134,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2015,1,12.36
+P02135,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2015,2,10.52
+P02136,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2015,3,13.38
+P02137,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2015,4,14.45
+P02138,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2016,1,12.33
+P02139,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2016,2,12.51
+P02140,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2016,3,14.61
+P02141,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2016,4,12.29
+P02142,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2017,1,12.33
+P02143,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2017,2,10.57
+P02144,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2017,3,12.93
+P02145,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2017,4,13.66
+P02146,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2018,1,13.23
+P02147,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2018,2,9.82
+P02148,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2018,3,13.84
+P02149,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2018,4,13.17
+P02150,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2019,1,11.97
+P02151,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2019,2,9.87
+P02152,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2019,3,10.46
+P02153,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2019,4,10.53
+P02154,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2020,1,10.88
+P02155,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2020,2,8.98
+P02156,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2020,3,9.75
+P02157,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2020,4,10.64
+P02158,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2021,1,11.74
+P02159,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2021,2,9.49
+P02160,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2021,3,10.31
+P02161,Zaozhuang,Shandong,Huadian Power International,Tengzhou Power Plant,2021,4,12.02
+P01312,Chizhou,Anhui,GD Power Development,Chizhou Power Plant,2019,1,7.92
+P01313,Chizhou,Anhui,GD Power Development,Chizhou Power Plant,2019,2,6.07
+P01314,Chizhou,Anhui,GD Power Development,Chizhou Power Plant,2019,3,8.84
+P01315,Chizhou,Anhui,GD Power Development,Chizhou Power Plant,2019,4,7.8
+P01316,Chizhou,Anhui,GD Power Development,Chizhou Power Plant,2020,1,5.78
+P01317,Chizhou,Anhui,GD Power Development,Chizhou Power Plant,2020,2,6.5
+P01318,Chizhou,Anhui,GD Power Development,Chizhou Power Plant,2020,3,6.21
+P01319,Chizhou,Anhui,GD Power Development,Chizhou Power Plant,2020,4,7.76
+P01320,Chizhou,Anhui,GD Power Development,Chizhou Power Plant,2021,1,8.47
+P01321,Chizhou,Anhui,GD Power Development,Chizhou Power Plant,2021,2,6.54
+P01322,Chizhou,Anhui,GD Power Development,Chizhou Power Plant,2021,3,8.52
+P01323,Chizhou,Anhui,GD Power Development,Chizhou Power Plant,2021,4,8.85
+P01819,Shenyang,Liaoning,Shenyang Jinshan Energy,Jinshan Thermal Power Plant,2018,3,4.69
+P01820,Shenyang,Liaoning,Shenyang Jinshan Energy,Jinshan Thermal Power Plant,2018,4,5.12
+P01821,Shenyang,Liaoning,Shenyang Jinshan Energy,Jinshan Thermal Power Plant,2019,1,5.97
+P01822,Shenyang,Liaoning,Shenyang Jinshan Energy,Jinshan Thermal Power Plant,2019,2,3.83
+P01823,Shenyang,Liaoning,Shenyang Jinshan Energy,Jinshan Thermal Power Plant,2019,3,5.85
+P01824,Shenyang,Liaoning,Shenyang Jinshan Energy,Jinshan Thermal Power Plant,2019,4,4.94
+P01825,Shenyang,Liaoning,Shenyang Jinshan Energy,Jinshan Thermal Power Plant,2020,1,5.11
+P01826,Shenyang,Liaoning,Shenyang Jinshan Energy,Jinshan Thermal Power Plant,2020,2,3.31
+P01827,Shenyang,Liaoning,Shenyang Jinshan Energy,Jinshan Thermal Power Plant,2020,3,3.36
+P02729,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2011,1,28.93
+P02730,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2011,2,35.95
+P02731,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2011,3,28.14
+P02732,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2011,4,28.63
+P01376,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2012,1,32.28
+P01377,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2012,2,34.99
+P01378,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2012,3,32.71
+P01379,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2012,4,22.96
+P01380,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2013,1,32.34
+P01381,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2013,2,23.02
+P01382,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2013,3,34.05
+P01383,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2013,4,31.91
+P01384,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2014,1,28.16
+P01385,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2014,2,35.2
+P01386,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2014,3,26.13
+P01387,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2014,4,26.67
+P01388,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2015,1,25.62
+P01389,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2015,2,33.37
+P01390,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2015,3,25.0
+P01391,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2015,4,48.54
+P01392,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2016,1,53.97
+P01393,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2016,2,57.97
+P01394,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2016,3,55.34
+P01395,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2016,4,59.84
+P01396,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2017,1,48.1
+P01397,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2017,2,47.32
+P01398,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2017,3,65.17
+P01399,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2017,4,43.47
+P01400,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2018,1,48.77
+P01401,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2018,2,48.0
+P01402,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2018,3,61.9
+P01403,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2018,4,46.9
+P01404,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2019,1,55.41
+P01405,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2019,2,43.77
+P01406,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2019,3,51.77
+P01407,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2019,4,49.04
+P01408,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2020,1,36.25
+P01409,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2020,2,48.32
+P01410,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2020,3,63.98
+P01411,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2020,4,50.78
+P01412,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2021,1,53.59
+P01413,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2021,2,54.77
+P01414,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2021,3,57.17
+P01415,Taizhou,Jiangsu,GD Power Development,Taizhou Power Plant,2021,4,56.21
+P02911,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2008,4,10.35
+P02934,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2009,1,9.99
+P02957,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2009,2,11.76
+P02967,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2009,3,8.68
+P03006,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2009,4,12.29
+P02579,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2010,1,12.31
+P02580,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2010,2,10.88
+P02581,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2010,3,11.11
+P02582,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2010,4,8.7
+P02583,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2011,1,11.07
+P02584,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2011,2,9.48
+P02585,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2011,3,11.38
+P02586,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2011,4,10.97
+P02086,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2012,1,13.0
+P02087,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2012,2,10.79
+P02088,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2012,3,13.11
+P02089,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2012,4,12.8
+P02090,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2014,1,12.7
+P02091,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2014,2,12.19
+P02092,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2014,3,14.75
+P02093,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2014,4,13.62
+P02094,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2015,1,12.32
+P02095,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2015,2,12.62
+P02096,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2015,3,11.86
+P02097,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2015,4,12.72
+P02098,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2016,1,12.53
+P02099,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2016,2,10.12
+P02100,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2016,3,13.68
+P02101,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2016,4,13.02
+P02102,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2017,1,13.81
+P02103,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2017,2,9.36
+P02104,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2017,3,13.74
+P02105,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2017,4,13.65
+P02106,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2018,1,13.63
+P02107,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2018,2,9.47
+P02108,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2018,3,13.89
+P02109,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2018,4,12.93
+P02110,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2019,1,13.23
+P02111,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2019,2,9.96
+P02112,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2019,3,10.0
+P02113,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2019,4,11.5
+P02114,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2020,1,13.06
+P02115,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2020,2,8.23
+P02116,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2020,3,9.66
+P02117,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2020,4,12.18
+P02118,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2021,1,13.06
+P02119,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2021,2,10.02
+P02120,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2021,3,10.76
+P02121,Jinan,Shandong,Huadian Power International,Zhangqiu Power Plant,2021,4,12.61
+P02907,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2008,4,33.06
+P02930,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2009,1,16.97
+P02953,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2009,2,33.96
+P02963,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2009,3,35.99
+P03002,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2009,4,31.78
+P02595,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2010,1,26.76
+P02596,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2010,2,34.54
+P02597,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2010,3,35.6
+P02598,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2010,4,34.8
+P02599,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2011,1,23.92
+P02600,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2011,2,34.87
+P02601,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2011,3,31.25
+P02602,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2011,4,28.36
+P01938,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2012,1,25.7
+P01939,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2012,2,34.27
+P01940,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2012,3,35.64
+P01941,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2012,4,25.49
+P01942,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2013,1,23.8
+P01943,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2013,2,36.7
+P01944,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2013,3,36.1
+P01945,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2013,4,31.73
+P01946,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2014,1,15.99
+P01947,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2014,2,36.63
+P01948,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2014,3,29.97
+P01949,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2014,4,25.52
+P01950,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2015,1,26.03
+P01951,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2015,2,36.76
+P01952,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2015,3,34.75
+P01953,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2015,4,33.02
+P01954,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2016,1,31.75
+P01955,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2016,2,20.14
+P01956,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2016,3,30.57
+P01957,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2016,4,35.37
+P01958,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2017,1,21.91
+P01959,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2017,2,18.66
+P01960,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2017,3,33.54
+P01961,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2017,4,33.16
+P01962,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2018,1,18.45
+P01963,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2018,2,33.31
+P01964,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2018,3,31.29
+P01965,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2018,4,32.66
+P01966,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2019,1,24.81
+P01967,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2019,2,22.85
+P01968,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2019,3,25.49
+P01969,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2019,4,24.09
+P01970,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2020,1,19.3
+P01971,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2020,2,16.58
+P01972,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2020,3,31.83
+P01973,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2020,4,33.53
+P01974,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2021,1,25.16
+P01975,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2021,2,31.55
+P01976,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2021,3,25.93
+P01977,Jining,Shandong,Huadian Power International,Zouxian Power Plant,2021,4,26.66
+P02910,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2008,4,6.6
+P02933,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2009,1,7.21
+P02956,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2009,2,6.7
+P02966,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2009,3,7.21
+P03005,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2009,4,6.59
+P02547,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2010,1,6.5
+P02548,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2010,2,7.1
+P02549,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2010,3,7.5
+P02550,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2010,4,6.2
+P02551,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2011,1,7.33
+P02552,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2011,2,5.71
+P02553,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2011,3,6.22
+P02554,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2011,4,6.64
+P02054,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2014,1,14.04
+P02055,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2014,2,16.11
+P02056,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2014,3,13.05
+P02057,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2014,4,11.08
+P02058,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2015,1,12.65
+P02059,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2015,2,12.28
+P02060,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2015,3,12.51
+P02061,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2015,4,11.83
+P02062,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2016,1,11.93
+P02063,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2016,2,11.34
+P02064,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2016,3,13.81
+P02065,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2016,4,13.18
+P02066,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2017,1,12.43
+P02067,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2017,2,11.25
+P02068,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2017,3,12.24
+P02069,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2017,4,12.12
+P02070,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2018,1,13.07
+P02071,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2018,2,9.41
+P02072,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2018,3,13.67
+P02073,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2018,4,13.06
+P02074,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2019,1,11.78
+P02075,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2019,2,9.27
+P02076,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2019,3,9.7
+P02077,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2019,4,9.9
+P02078,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2020,1,11.38
+P02079,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2020,2,7.89
+P02080,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2020,3,10.79
+P02081,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2020,4,11.96
+P02082,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2021,1,11.95
+P02083,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2021,2,9.46
+P02084,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2021,3,9.67
+P02085,Zibo,Shandong,Huadian Power International,Zibo Power Plant,2021,4,12.12
+P03140,Huaibei,Anhui,Shenergy,Huaibei Shenwan Power Plant,2016,4,10.11
+P03155,Huaibei,Anhui,Shenergy,Huaibei Shenwan Power Plant,2017,1,14.15
+P03169,Huaibei,Anhui,Shenergy,Huaibei Shenwan Power Plant,2017,2,9.61
+P03184,Huaibei,Anhui,Shenergy,Huaibei Shenwan Power Plant,2017,3,15.97
+P03191,Huaibei,Anhui,Shenergy,Huaibei Shenwan Power Plant,2017,4,16.2
+P03217,Huaibei,Anhui,Shenergy,Huaibei Shenwan Power Plant,2018,1,15.31
+P03233,Huaibei,Anhui,Shenergy,Huaibei Shenwan Power Plant,2018,2,13.07
+P03248,Huaibei,Anhui,Shenergy,Huaibei Shenwan Power Plant,2018,3,19.29
+P03253,Huaibei,Anhui,Shenergy,Huaibei Shenwan Power Plant,2018,4,17.76
+P03258,Huaibei,Anhui,Shenergy,Huaibei Shenwan Power Plant,2019,1,15.59
+P03263,Huaibei,Anhui,Shenergy,Huaibei Shenwan Power Plant,2019,2,15.21
+P03268,Huaibei,Anhui,Shenergy,Huaibei Shenwan Power Plant,2019,3,17.79
+P03273,Huaibei,Anhui,Shenergy,Huaibei Shenwan Power Plant,2019,4,15.46
+P03278,Huaibei,Anhui,Shenergy,Huaibei Shenwan Power Plant,2020,1,15.83
+P03283,Huaibei,Anhui,Shenergy,Huaibei Shenwan Power Plant,2020,2,8.24
+P03288,Huaibei,Anhui,Shenergy,Huaibei Shenwan Power Plant,2020,3,12.05
+P03292,Huaibei,Anhui,Shenergy,Huaibei Shenwan Power Plant,2020,4,17.79
+P03297,Huaibei,Anhui,Shenergy,Huaibei Shenwan Power Plant,2021,1,16.0
+P03302,Huaibei,Anhui,Shenergy,Huaibei Shenwan Power Plant,2021,2,14.0
+P03307,Huaibei,Anhui,Shenergy,Huaibei Shenwan Power Plant,2021,3,14.86
+P03312,Huaibei,Anhui,Shenergy,Huaibei Shenwan Power Plant,2021,4,11.24
+P00089,Huainan,Anhui,Shanghai Electric Power,Huaihu Tianji Power Plant,2016,1,14.06
+P00090,Huainan,Anhui,Shanghai Electric Power,Huaihu Tianji Power Plant,2016,2,8.44
+P00091,Huainan,Anhui,Shanghai Electric Power,Huaihu Tianji Power Plant,2016,3,18.3
+P00092,Huainan,Anhui,Shanghai Electric Power,Huaihu Tianji Power Plant,2016,4,19.67
+P00093,Huainan,Anhui,Shanghai Electric Power,Huaihu Tianji Power Plant,2017,1,15.08
+P00094,Huainan,Anhui,Shanghai Electric Power,Huaihu Tianji Power Plant,2017,2,17.42
+P00095,Huainan,Anhui,Shanghai Electric Power,Huaihu Tianji Power Plant,2017,3,19.5
+P00096,Huainan,Anhui,Shanghai Electric Power,Huaihu Tianji Power Plant,2017,4,16.5
+P00097,Huainan,Anhui,Shanghai Electric Power,Huaihu Tianji Power Plant,2018,1,17.19
+P00098,Huainan,Anhui,Shanghai Electric Power,Huaihu Tianji Power Plant,2018,2,17.97
+P00099,Huainan,Anhui,Shanghai Electric Power,Huaihu Tianji Power Plant,2018,3,18.82
+P00100,Huainan,Anhui,Shanghai Electric Power,Huaihu Tianji Power Plant,2018,4,18.23
+P00101,Huainan,Anhui,Shanghai Electric Power,Huaihu Tianji Power Plant,2019,1,12.72
+P00102,Huainan,Anhui,Shanghai Electric Power,Huaihu Tianji Power Plant,2019,2,19.4735
+P00103,Huainan,Anhui,Shanghai Electric Power,Huaihu Tianji Power Plant,2019,3,20.0828
+P00104,Huainan,Anhui,Shanghai Electric Power,Huaihu Tianji Power Plant,2019,4,20.8636
+P00105,Huainan,Anhui,Shanghai Electric Power,Huaihu Tianji Power Plant,2020,1,17.4847
+P00106,Huainan,Anhui,Shanghai Electric Power,Huaihu Tianji Power Plant,2020,2,16.6418
+P00107,Huainan,Anhui,Shanghai Electric Power,Huaihu Tianji Power Plant,2020,3,20.795
+P00108,Huainan,Anhui,Shanghai Electric Power,Huaihu Tianji Power Plant,2020,4,17.2457
+P00109,Huainan,Anhui,Shanghai Electric Power,Huaihu Tianji Power Plant,2021,1,20.8747
+P00110,Huainan,Anhui,Shanghai Electric Power,Huaihu Tianji Power Plant,2021,2,15.4173
+P00111,Huainan,Anhui,Shanghai Electric Power,Huaihu Tianji Power Plant,2021,3,19.3729
+P00112,Huainan,Anhui,Shanghai Electric Power,Huaihu Tianji Power Plant,2021,4,17.844
+P02563,Luohe,Henan,Huadian Power International,Luohe Power Plant,2010,1,5.01
+P02564,Luohe,Henan,Huadian Power International,Luohe Power Plant,2010,2,6.41
+P02565,Luohe,Henan,Huadian Power International,Luohe Power Plant,2010,3,9.08
+P02566,Luohe,Henan,Huadian Power International,Luohe Power Plant,2010,4,6.3
+P02567,Luohe,Henan,Huadian Power International,Luohe Power Plant,2011,1,8.91
+P02568,Luohe,Henan,Huadian Power International,Luohe Power Plant,2011,2,6.99
+P02569,Luohe,Henan,Huadian Power International,Luohe Power Plant,2011,3,11.46
+P02570,Luohe,Henan,Huadian Power International,Luohe Power Plant,2011,4,9.84
+P02238,Luohe,Henan,Huadian Power International,Luohe Power Plant,2012,1,9.9
+P02239,Luohe,Henan,Huadian Power International,Luohe Power Plant,2012,2,7.35
+P02240,Luohe,Henan,Huadian Power International,Luohe Power Plant,2012,3,8.8
+P02241,Luohe,Henan,Huadian Power International,Luohe Power Plant,2012,4,8.65
+P02242,Luohe,Henan,Huadian Power International,Luohe Power Plant,2013,1,8.9
+P02243,Luohe,Henan,Huadian Power International,Luohe Power Plant,2013,2,7.5
+P02244,Luohe,Henan,Huadian Power International,Luohe Power Plant,2013,3,8.2
+P02245,Luohe,Henan,Huadian Power International,Luohe Power Plant,2013,4,7.8
+P02246,Luohe,Henan,Huadian Power International,Luohe Power Plant,2014,1,8.82
+P02247,Luohe,Henan,Huadian Power International,Luohe Power Plant,2014,2,7.91
+P02248,Luohe,Henan,Huadian Power International,Luohe Power Plant,2014,3,8.33
+P02249,Luohe,Henan,Huadian Power International,Luohe Power Plant,2014,4,5.86
+P02250,Luohe,Henan,Huadian Power International,Luohe Power Plant,2015,1,7.88
+P02251,Luohe,Henan,Huadian Power International,Luohe Power Plant,2015,2,5.19
+P02252,Luohe,Henan,Huadian Power International,Luohe Power Plant,2015,3,5.85
+P02253,Luohe,Henan,Huadian Power International,Luohe Power Plant,2015,4,6.95
+P02254,Luohe,Henan,Huadian Power International,Luohe Power Plant,2016,1,7.69
+P02255,Luohe,Henan,Huadian Power International,Luohe Power Plant,2016,2,5.14
+P02256,Luohe,Henan,Huadian Power International,Luohe Power Plant,2016,3,6.79
+P02257,Luohe,Henan,Huadian Power International,Luohe Power Plant,2016,4,7.59
+P02258,Luohe,Henan,Huadian Power International,Luohe Power Plant,2017,1,7.54
+P02259,Luohe,Henan,Huadian Power International,Luohe Power Plant,2017,2,5.33
+P02260,Luohe,Henan,Huadian Power International,Luohe Power Plant,2017,3,7.05
+P02261,Luohe,Henan,Huadian Power International,Luohe Power Plant,2017,4,6.67
+P02262,Luohe,Henan,Huadian Power International,Luohe Power Plant,2018,1,7.82
+P02263,Luohe,Henan,Huadian Power International,Luohe Power Plant,2018,2,5.06
+P02264,Luohe,Henan,Huadian Power International,Luohe Power Plant,2018,3,7.46
+P02265,Luohe,Henan,Huadian Power International,Luohe Power Plant,2018,4,6.97
+P02266,Luohe,Henan,Huadian Power International,Luohe Power Plant,2019,1,8.16
+P02267,Luohe,Henan,Huadian Power International,Luohe Power Plant,2019,2,4.25
+P02268,Luohe,Henan,Huadian Power International,Luohe Power Plant,2019,3,8.46
+P02269,Luohe,Henan,Huadian Power International,Luohe Power Plant,2019,4,7.22
+P02270,Luohe,Henan,Huadian Power International,Luohe Power Plant,2020,1,7.69
+P02271,Luohe,Henan,Huadian Power International,Luohe Power Plant,2020,2,4.64
+P02272,Luohe,Henan,Huadian Power International,Luohe Power Plant,2020,3,6.34
+P02273,Luohe,Henan,Huadian Power International,Luohe Power Plant,2020,4,8.41
+P02274,Luohe,Henan,Huadian Power International,Luohe Power Plant,2021,1,7.61
+P02275,Luohe,Henan,Huadian Power International,Luohe Power Plant,2021,2,6.15
+P02276,Luohe,Henan,Huadian Power International,Luohe Power Plant,2021,3,7.62
+P02277,Luohe,Henan,Huadian Power International,Luohe Power Plant,2021,4,6.86
+P02909,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2008,4,21.81
+P02932,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2009,1,19.81
+P02955,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2009,2,25.52
+P02965,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2009,3,25.13
+P03004,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2009,4,23.43
+P02571,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2010,1,20.69
+P02572,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2010,2,29.08
+P02573,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2010,3,25.43
+P02574,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2010,4,25.1
+P02575,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2011,1,22.34
+P02576,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2011,2,24.78
+P02577,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2011,3,24.91
+P02578,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2011,4,24.87
+P02014,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2012,1,22.0
+P02015,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2012,2,28.05
+P02016,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2012,3,29.82
+P02017,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2012,4,27.53
+P02018,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2013,1,22.4
+P02019,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2013,2,23.8
+P02020,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2013,3,31.3
+P02021,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2013,4,30.94
+P02022,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2014,1,27.43
+P02023,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2014,2,27.45
+P02024,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2014,3,32.63
+P02025,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2014,4,26.76
+P02026,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2015,1,25.24
+P02027,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2015,2,25.12
+P02028,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2015,3,28.73
+P02029,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2015,4,22.54
+P02030,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2016,1,25.07
+P02031,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2016,2,22.32
+P02032,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2016,3,29.4
+P02033,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2016,4,25.89
+P02034,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2017,1,23.67
+P02035,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2017,2,22.39
+P02036,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2017,3,29.37
+P02037,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2017,4,23.16
+P02038,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2018,1,24.71
+P02039,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2018,2,24.45
+P02040,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2018,3,30.39
+P02041,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2018,4,29.06
+P02042,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2019,1,23.2
+P02043,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2019,2,23.35
+P02044,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2019,3,24.76
+P02045,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2019,4,23.79
+P02046,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2020,1,19.63
+P02047,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2020,2,16.43
+P02048,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2020,3,23.79
+P02049,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2020,4,22.68
+P02050,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2021,1,20.64
+P02051,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2021,2,21.42
+P02052,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2021,3,21.19
+P02053,Weifang,Shandong,Huadian Power International,Weifang Power Plant,2021,4,23.28
+P02619,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2010,3,16.65
+P02620,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2010,4,17.0
+P02621,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2011,1,15.07
+P02622,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2011,2,14.96
+P02623,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2011,3,16.05
+P02624,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2011,4,14.72
+P02162,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2012,1,14.9
+P02163,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2012,2,12.92
+P02164,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2012,3,14.32
+P02165,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2012,4,13.66
+P02166,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2013,1,12.2
+P02167,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2013,2,11.9
+P02168,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2013,3,14.6
+P02169,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2013,4,13.99
+P02170,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2015,1,10.53
+P02171,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2015,2,9.8
+P02172,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2015,3,11.65
+P02173,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2015,4,13.19
+P02174,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2016,1,10.84
+P02175,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2016,2,11.44
+P02176,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2016,3,13.13
+P02177,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2016,4,11.61
+P02178,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2017,1,10.05
+P02179,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2017,2,10.74
+P02180,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2017,3,13.03
+P02181,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2017,4,13.05
+P02182,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2018,1,10.45
+P02183,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2018,2,10.2
+P02184,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2018,3,13.52
+P02185,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2018,4,13.43
+P02186,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2019,1,10.38
+P02187,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2019,2,9.52
+P02188,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2019,3,8.31
+P02189,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2019,4,8.04
+P02190,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2020,1,6.58
+P02191,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2020,2,7.42
+P02192,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2020,3,9.34
+P02193,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2020,4,9.27
+P02194,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2021,1,8.05
+P02195,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2021,2,6.55
+P02196,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2021,3,8.48
+P02197,Yantai,Shandong,Huadian Power International,Longkou Power Plant,2021,4,11.24
+P00320,Mudanjiang,Heilongjiang,Huadian Energy,Mudanjiang No. 2 Power Plant,2016,1,8.83
+P00321,Mudanjiang,Heilongjiang,Huadian Energy,Mudanjiang No. 2 Power Plant,2016,2,8.67
+P00322,Mudanjiang,Heilongjiang,Huadian Energy,Mudanjiang No. 2 Power Plant,2016,3,9.55
+P00323,Mudanjiang,Heilongjiang,Huadian Energy,Mudanjiang No. 2 Power Plant,2016,4,8.83
+P00324,Mudanjiang,Heilongjiang,Huadian Energy,Mudanjiang No. 2 Power Plant,2017,1,8.56
+P00325,Mudanjiang,Heilongjiang,Huadian Energy,Mudanjiang No. 2 Power Plant,2017,2,7.96
+P00326,Mudanjiang,Heilongjiang,Huadian Energy,Mudanjiang No. 2 Power Plant,2017,3,8.71
+P00327,Mudanjiang,Heilongjiang,Huadian Energy,Mudanjiang No. 2 Power Plant,2017,4,9.49
+P00328,Mudanjiang,Heilongjiang,Huadian Energy,Mudanjiang No. 2 Power Plant,2018,1,10.58
+P00329,Mudanjiang,Heilongjiang,Huadian Energy,Mudanjiang No. 2 Power Plant,2018,2,8.34
+P00330,Mudanjiang,Heilongjiang,Huadian Energy,Mudanjiang No. 2 Power Plant,2018,3,9.4
+P00331,Mudanjiang,Heilongjiang,Huadian Energy,Mudanjiang No. 2 Power Plant,2018,4,9.07
+P00332,Mudanjiang,Heilongjiang,Huadian Energy,Mudanjiang No. 2 Power Plant,2019,1,9.83
+P00333,Mudanjiang,Heilongjiang,Huadian Energy,Mudanjiang No. 2 Power Plant,2019,2,7.41
+P00334,Mudanjiang,Heilongjiang,Huadian Energy,Mudanjiang No. 2 Power Plant,2019,3,8.77
+P00335,Mudanjiang,Heilongjiang,Huadian Energy,Mudanjiang No. 2 Power Plant,2019,4,8.89
+P00336,Mudanjiang,Heilongjiang,Huadian Energy,Mudanjiang No. 2 Power Plant,2020,1,9.43
+P00337,Mudanjiang,Heilongjiang,Huadian Energy,Mudanjiang No. 2 Power Plant,2020,2,8.32
+P00338,Mudanjiang,Heilongjiang,Huadian Energy,Mudanjiang No. 2 Power Plant,2020,3,9.99
+P02883,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2008,1,23.1
+P02886,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2008,2,17.14
+P02889,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2008,3,16.18
+P02902,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2008,4,12.04
+P02926,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2009,1,12.37
+P02949,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2009,2,10.35
+P02982,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2009,3,10.57
+P02997,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2009,4,15.76
+P02765,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2010,1,21.74
+P02766,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2010,2,8.11
+P02767,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2010,3,8.17
+P02768,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2010,4,19.91
+P02769,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2011,1,19.66
+P02770,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2011,2,13.75
+P02771,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2011,3,13.21
+P02772,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2011,4,21.96
+P01846,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2012,1,21.01
+P01847,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2012,2,11.92
+P01848,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2012,3,5.51
+P01849,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2012,4,17.23
+P01850,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2013,1,14.41
+P01851,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2013,2,9.33
+P01852,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2013,3,9.43
+P01853,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2013,4,17.83
+P01854,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2014,1,15.69
+P01855,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2014,2,9.96
+P01856,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2014,3,10.48
+P01857,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2014,4,13.91
+P01858,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2015,1,15.64
+P01859,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2015,2,5.78
+P01860,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2015,3,5.81
+P01861,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2015,4,13.85
+P01862,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2016,1,11.95
+P01863,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2016,2,11.49
+P01864,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2016,3,12.86
+P01865,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2016,4,17.74
+P01866,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2017,1,7.39
+P01867,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2017,2,4.29
+P01868,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2017,3,5.86
+P01869,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2017,4,7.53
+P01870,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2018,1,8.18
+P01871,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2018,2,7.46
+P01872,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2018,3,6.3
+P01873,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2018,4,13.16
+P01874,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2019,1,15.32
+P01875,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2019,2,5.48
+P01876,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2019,3,7.8
+P01877,Baiyin,Gansu,SDIC Power Holdings,Jingyuan No. 2 Power Plant,2019,4,13.56
+P00025,Yancheng,Jiangsu,Shanghai Electric Power,GCL Binhai Power Plant,2018,1,23.16
+P00026,Yancheng,Jiangsu,Shanghai Electric Power,GCL Binhai Power Plant,2018,2,23.76
+P00027,Yancheng,Jiangsu,Shanghai Electric Power,GCL Binhai Power Plant,2018,3,27.74
+P00028,Yancheng,Jiangsu,Shanghai Electric Power,GCL Binhai Power Plant,2018,4,28.16
+P00029,Yancheng,Jiangsu,Shanghai Electric Power,GCL Binhai Power Plant,2019,1,24.8
+P00030,Yancheng,Jiangsu,Shanghai Electric Power,GCL Binhai Power Plant,2019,2,22.9617
+P00031,Yancheng,Jiangsu,Shanghai Electric Power,GCL Binhai Power Plant,2019,3,24.8994
+P00032,Yancheng,Jiangsu,Shanghai Electric Power,GCL Binhai Power Plant,2019,4,22.5611
+P00033,Yancheng,Jiangsu,Shanghai Electric Power,GCL Binhai Power Plant,2020,1,18.8228
+P00034,Yancheng,Jiangsu,Shanghai Electric Power,GCL Binhai Power Plant,2020,2,26.1638
+P00035,Yancheng,Jiangsu,Shanghai Electric Power,GCL Binhai Power Plant,2020,3,26.8782
+P00036,Yancheng,Jiangsu,Shanghai Electric Power,GCL Binhai Power Plant,2020,4,27.2338
+P00037,Yancheng,Jiangsu,Shanghai Electric Power,GCL Binhai Power Plant,2021,1,25.8949
+P00038,Yancheng,Jiangsu,Shanghai Electric Power,GCL Binhai Power Plant,2021,2,29.3471
+P00039,Yancheng,Jiangsu,Shanghai Electric Power,GCL Binhai Power Plant,2021,3,27.5525
+P00040,Yancheng,Jiangsu,Shanghai Electric Power,GCL Binhai Power Plant,2021,4,23.6165
+P02895,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2008,4,13.48
+P02919,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2009,1,14.21
+P02942,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2009,2,16.09
+P02974,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2009,3,18.49
+P02990,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2009,4,21.9
+P02733,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2010,1,24.09
+P02734,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2010,2,20.47
+P02735,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2010,3,23.33
+P02736,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2010,4,20.02
+P02737,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2011,1,25.78
+P02738,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2011,2,26.49
+P02739,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2011,3,20.94
+P02740,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2011,4,21.46
+P01428,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2012,1,23.12
+P01429,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2012,2,22.33
+P01430,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2012,3,16.52
+P01431,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2012,4,19.69
+P01432,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2013,1,19.17
+P01433,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2013,2,14.82
+P01434,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2013,3,25.5
+P01435,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2013,4,21.54
+P01436,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2014,1,22.2
+P01437,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2014,2,21.27
+P01438,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2014,3,21.58
+P01439,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2014,4,21.32
+P01440,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2015,1,18.51
+P01441,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2015,2,18.49
+P01442,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2015,3,19.22
+P01443,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2015,4,13.37
+P01444,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2016,1,15.85
+P01445,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2016,2,12.86
+P01446,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2016,3,17.33
+P01447,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2016,4,19.77
+P01448,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2017,1,12.94
+P01449,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2017,2,17.84
+P01450,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2017,3,18.6
+P01451,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2017,4,10.86
+P01452,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2018,1,13.94
+P01453,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2018,2,12.75
+P01454,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2018,3,15.34
+P01455,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2018,4,16.64
+P01456,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2019,1,15.9
+P01457,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2019,2,14.73
+P01458,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2019,3,18.97
+P01459,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2019,4,18.16
+P01460,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2020,1,14.7
+P01461,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2020,2,13.96
+P01462,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2020,3,16.31
+P01463,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2020,4,18.07
+P01464,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2021,1,14.59
+P01465,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2021,2,18.28
+P01466,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2021,3,17.1
+P01467,Shizuishan,Ningxia,GD Power Development,Shizuishan Power Plant,2021,4,17.26
+P02334,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2012,1,9.7
+P02335,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2012,2,9.16
+P02336,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2012,3,7.6
+P02337,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2012,4,9.04
+P02338,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2013,1,10.5
+P02339,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2013,2,7.9
+P02340,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2013,3,8.8
+P02341,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2013,4,10.29
+P02342,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2014,1,10.43
+P02343,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2014,2,8.0
+P02344,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2014,3,5.69
+P02345,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2014,4,9.57
+P02346,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2015,1,10.34
+P02347,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2015,2,6.89
+P02348,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2015,3,7.78
+P02349,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2015,4,10.31
+P02350,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2016,1,10.59
+P02351,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2016,2,7.12
+P02352,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2016,3,8.76
+P02353,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2016,4,8.96
+P02354,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2017,1,10.15
+P02355,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2017,2,8.43
+P02356,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2017,3,8.84
+P02357,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2017,4,9.95
+P02358,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2018,1,10.14
+P02359,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2018,2,7.48
+P02360,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2018,3,9.91
+P02361,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2018,4,10.07
+P02362,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2019,1,9.67
+P02363,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2019,2,9.19
+P02364,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2019,3,8.31
+P02365,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2019,4,9.0
+P02366,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2020,1,9.66
+P02367,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2020,2,6.0
+P02368,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2020,3,7.26
+P02369,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2020,4,8.61
+P02370,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2021,1,9.23
+P02371,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2021,2,7.45
+P02372,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2021,3,6.23
+P02373,Shijiazhuang,Hebei,Huadian Power International,Luhua Power Plant,2021,4,6.86
+P01564,Zhoushan,Zhejiang,GD Power Development,Zhoushan Power Plant,2019,1,11.81
+P01565,Zhoushan,Zhejiang,GD Power Development,Zhoushan Power Plant,2019,2,12.08
+P01566,Zhoushan,Zhejiang,GD Power Development,Zhoushan Power Plant,2019,3,11.46
+P01567,Zhoushan,Zhejiang,GD Power Development,Zhoushan Power Plant,2019,4,10.63
+P01568,Zhoushan,Zhejiang,GD Power Development,Zhoushan Power Plant,2020,1,8.25
+P01569,Zhoushan,Zhejiang,GD Power Development,Zhoushan Power Plant,2020,2,9.69
+P01570,Zhoushan,Zhejiang,GD Power Development,Zhoushan Power Plant,2020,3,9.36
+P01571,Zhoushan,Zhejiang,GD Power Development,Zhoushan Power Plant,2020,4,7.62
+P01572,Zhoushan,Zhejiang,GD Power Development,Zhoushan Power Plant,2021,1,9.57
+P01573,Zhoushan,Zhejiang,GD Power Development,Zhoushan Power Plant,2021,2,9.69
+P01574,Zhoushan,Zhejiang,GD Power Development,Zhoushan Power Plant,2021,3,10.24
+P01575,Zhoushan,Zhejiang,GD Power Development,Zhoushan Power Plant,2021,4,6.3
+P00980,Suzhou,Jiangsu,GD Power Development,Taicang Power Plant,2019,1,18.78
+P00981,Suzhou,Jiangsu,GD Power Development,Taicang Power Plant,2019,2,20.17
+P00982,Suzhou,Jiangsu,GD Power Development,Taicang Power Plant,2019,3,14.34
+P00983,Suzhou,Jiangsu,GD Power Development,Taicang Power Plant,2019,4,17.55
+P00984,Suzhou,Jiangsu,GD Power Development,Taicang Power Plant,2020,1,12.97
+P00985,Suzhou,Jiangsu,GD Power Development,Taicang Power Plant,2020,2,18.43
+P00986,Suzhou,Jiangsu,GD Power Development,Taicang Power Plant,2020,3,14.33
+P00987,Suzhou,Jiangsu,GD Power Development,Taicang Power Plant,2020,4,18.62
+P00988,Suzhou,Jiangsu,GD Power Development,Taicang Power Plant,2021,1,19.07
+P00989,Suzhou,Jiangsu,GD Power Development,Taicang Power Plant,2021,2,20.25
+P00990,Suzhou,Jiangsu,GD Power Development,Taicang Power Plant,2021,3,18.39
+P00991,Suzhou,Jiangsu,GD Power Development,Taicang Power Plant,2021,4,14.99
+P01552,Huludao,Liaoning,GD Power Development,Suizhong Power Plant,2019,1,37.57
+P01553,Huludao,Liaoning,GD Power Development,Suizhong Power Plant,2019,2,44.98
+P01554,Huludao,Liaoning,GD Power Development,Suizhong Power Plant,2019,3,52.31
+P01555,Huludao,Liaoning,GD Power Development,Suizhong Power Plant,2019,4,33.58
+P01556,Huludao,Liaoning,GD Power Development,Suizhong Power Plant,2020,1,29.72
+P01557,Huludao,Liaoning,GD Power Development,Suizhong Power Plant,2020,2,45.1
+P01558,Huludao,Liaoning,GD Power Development,Suizhong Power Plant,2020,3,45.87
+P01559,Huludao,Liaoning,GD Power Development,Suizhong Power Plant,2020,4,34.77
+P01560,Huludao,Liaoning,GD Power Development,Suizhong Power Plant,2021,1,31.0
+P01561,Huludao,Liaoning,GD Power Development,Suizhong Power Plant,2021,2,33.87
+P01562,Huludao,Liaoning,GD Power Development,Suizhong Power Plant,2021,3,61.8
+P01563,Huludao,Liaoning,GD Power Development,Suizhong Power Plant,2021,4,42.21
+P01588,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2014,1,17.33
+P01589,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2014,2,18.13
+P01590,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2014,3,18.51
+P01591,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2014,4,10.2
+P01592,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2015,1,14.48
+P01593,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2015,2,9.55
+P01594,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2015,3,15.75
+P01595,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2015,4,13.87
+P01596,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2016,1,15.62
+P01597,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2016,2,10.08
+P01598,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2016,3,12.68
+P01599,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2016,4,10.82
+P01600,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2017,1,12.03
+P01601,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2017,2,12.71
+P01602,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2017,3,17.26
+P01603,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2017,4,13.49
+P01604,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2018,1,16.77
+P01605,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2018,2,18.63
+P01606,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2018,3,36.06
+P01607,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2018,4,29.71
+P01608,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2019,1,33.49
+P01609,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2019,2,33.31
+P01610,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2019,3,30.98
+P01611,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2019,4,31.19
+P01612,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2020,1,24.07
+P01613,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2020,2,28.43
+P01614,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2020,3,32.34
+P01615,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2020,4,33.96
+P01616,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2021,1,39.87
+P01617,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2021,2,27.21
+P01618,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2021,3,39.78
+P01619,Bengbu,Anhui,GD Power Development,Bengbu Power Plant,2021,4,30.9
+P03151,Chifeng,Inner Mongolia,Beijing Jingneng Power,Chifeng Power Plant,2017,1,4.71
+P03166,Chifeng,Inner Mongolia,Beijing Jingneng Power,Chifeng Power Plant,2017,2,2.54
+P03181,Chifeng,Inner Mongolia,Beijing Jingneng Power,Chifeng Power Plant,2017,3,2.63
+P03203,Chifeng,Inner Mongolia,Beijing Jingneng Power,Chifeng Power Plant,2017,4,4.22
+P03213,Chifeng,Inner Mongolia,Beijing Jingneng Power,Chifeng Power Plant,2018,1,5.01
+P03229,Chifeng,Inner Mongolia,Beijing Jingneng Power,Chifeng Power Plant,2018,2,3.1
+P03244,Chifeng,Inner Mongolia,Beijing Jingneng Power,Chifeng Power Plant,2018,3,3.87
+P02897,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2008,4,5.06
+P02921,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2009,1,5.89
+P02944,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2009,2,5.21
+P02976,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2009,3,5.77
+P02992,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2009,4,6.44
+P02721,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2010,1,6.41
+P02722,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2010,2,6.41
+P02723,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2010,3,6.41
+P02724,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2010,4,5.64
+P02725,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2011,1,6.99
+P02726,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2011,2,5.59
+P02727,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2011,3,7.04
+P02728,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2011,4,5.8
+P01324,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2012,1,6.25
+P01325,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2012,2,7.38
+P01326,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2012,3,6.23
+P01327,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2012,4,6.18
+P01328,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2013,1,7.05
+P01329,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2013,2,4.77
+P01330,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2013,3,6.44
+P01331,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2013,4,6.49
+P01332,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2014,1,6.78
+P01333,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2014,2,6.51
+P01334,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2014,3,4.36
+P01335,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2014,4,5.77
+P01336,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2015,1,6.77
+P01337,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2015,2,6.02
+P01338,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2015,3,3.55
+P01339,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2015,4,5.91
+P01340,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2016,1,6.66
+P01341,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2016,2,5.0
+P01342,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2016,3,5.48
+P01343,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2016,4,6.76
+P01344,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2017,1,6.68
+P01345,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2017,2,5.25
+P01346,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2017,3,4.85
+P01347,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2017,4,6.64
+P01348,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2018,1,5.7
+P01349,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2018,2,7.08
+P01350,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2018,3,5.82
+P01351,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2018,4,5.34
+P01352,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2019,1,6.5
+P01353,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2019,2,4.18
+P01354,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2019,3,6.83
+P01355,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2019,4,6.8
+P01356,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2020,1,5.56
+P01357,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2020,2,4.45
+P01358,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2020,3,4.9
+P01359,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2020,4,5.84
+P01360,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2021,1,5.12
+P01361,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2021,2,2.95
+P01362,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2021,3,1.86
+P01363,Handan,Hebei,GD Power Development,Hebei Handan Power Plant,2021,4,3.91
+P02901,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2008,4,9.13
+P02925,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2009,1,8.22
+P02948,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2009,2,5.18
+P02980,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2009,3,7.88
+P02996,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2009,4,9.3
+P02649,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2010,1,9.21
+P02650,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2010,2,6.23
+P02651,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2010,3,5.61
+P02652,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2010,4,9.4
+P02653,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2011,1,10.05
+P02654,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2011,2,7.97
+P02655,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2011,3,8.83
+P02656,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2011,4,9.74
+P00586,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2012,1,10.04
+P00587,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2012,2,7.51
+P00588,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2012,3,7.2
+P00589,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2012,4,10.43
+P00590,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2013,1,10.7
+P00591,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2013,2,6.6
+P00592,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2013,3,6.51
+P00593,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2013,4,11.68
+P00594,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2014,1,9.99
+P00595,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2014,2,7.91
+P00596,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2014,3,8.54
+P00597,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2014,4,9.79
+P00598,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2015,1,9.1
+P00599,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2015,2,5.89
+P00600,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2015,3,5.49
+P00601,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2015,4,9.33
+P00602,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2016,1,9.28
+P00603,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2016,2,4.95
+P00604,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2016,3,8.01
+P00605,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2016,4,9.22
+P00606,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2017,1,8.99
+P00607,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2017,2,5.66
+P00608,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2017,3,7.04
+P00609,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2017,4,10.13
+P00610,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2018,1,10.04
+P00611,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2018,2,5.67
+P00612,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2018,3,10.77
+P00613,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2018,4,10.52
+P00614,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2019,1,10.43
+P00615,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2019,2,8.28
+P00616,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2019,3,9.5
+P00617,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2019,4,9.92
+P00618,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2020,1,9.88
+P00619,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2020,2,9.25
+P00620,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2020,3,8.18
+P00621,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2020,4,11.55
+P00622,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2021,1,9.89
+P00623,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2021,2,8.75
+P00624,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2021,3,9.9
+P00625,Ordos,Inner Mongolia,GD Power Development,Dongsheng Power Plant,2021,4,10.54
+P01710,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2012,1,8.78
+P01711,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2012,2,6.38
+P01712,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2012,3,4.38
+P01713,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2012,4,8.6
+P01714,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2013,1,10.33
+P01715,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2013,2,8.81
+P01716,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2013,3,2.28
+P01717,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2013,4,7.63
+P01718,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2014,1,10.39
+P01719,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2014,2,5.71
+P01720,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2014,3,4.34
+P01721,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2014,4,8.35
+P01722,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2015,1,9.95
+P01723,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2015,2,4.22
+P01724,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2015,3,3.82
+P01725,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2015,4,7.32
+P01726,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2016,1,8.7
+P01727,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2016,2,1.95
+P01728,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2016,3,1.39
+P01729,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2016,4,7.55
+P01730,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2017,1,9.13
+P01731,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2017,2,0.77
+P01732,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2017,3,2.11
+P01733,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2017,4,7.35
+P01734,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2018,1,9.67
+P01735,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2018,2,4.26
+P01736,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2018,3,6.67
+P01737,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2018,4,9.05
+P01738,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2019,1,10.1
+P01739,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2019,2,3.62
+P01740,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2019,3,4.4
+P01741,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2019,4,8.65
+P01742,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2020,1,9.78
+P01743,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2020,2,5.95
+P01744,Jiuquan,Gansu,GD Power Development,Jiuquan Power Plant,2020,3,6.44
+P00524,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2012,3,10.67
+P00525,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2012,4,13.66
+P00526,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2013,1,14.87
+P00527,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2013,2,13.79
+P00528,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2013,3,15.99
+P00529,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2013,4,16.75
+P00530,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2014,1,17.93
+P00531,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2014,2,10.36
+P00532,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2014,3,8.93
+P00533,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2014,4,12.41
+P00534,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2015,1,10.63
+P00535,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2015,2,9.96
+P00536,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2015,3,11.48
+P00537,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2015,4,4.77
+P00538,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2016,1,6.78
+P00539,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2016,2,9.95
+P00540,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2016,3,11.5
+P00541,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2016,4,19.3
+P00542,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2017,1,19.88
+P00543,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2017,2,12.29
+P00544,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2017,3,13.63
+P00545,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2017,4,21.32
+P00546,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2018,1,29.74
+P00547,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2018,2,27.43
+P00548,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2018,3,19.2
+P00549,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2018,4,40.66
+P00550,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2019,1,27.7
+P00551,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2019,2,37.61
+P00552,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2019,3,35.27
+P00553,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2019,4,54.72
+P00554,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2020,1,33.0
+P00555,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2020,2,40.2
+P00556,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2020,3,38.55
+P00557,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2020,4,40.73
+P00558,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2021,1,41.23
+P00559,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2021,2,47.89
+P00560,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2021,3,42.79
+P00561,Qinzhou,Guangxi,SDIC Power Holdings,SDIC Qinzhou Power Plant,2021,4,38.66
+P01828,Tieling,Liaoning,Shenyang Jinshan Energy,Tieling Power Plant,2018,3,34.04
+P01829,Tieling,Liaoning,Shenyang Jinshan Energy,Tieling Power Plant,2018,4,20.16
+P01830,Tieling,Liaoning,Shenyang Jinshan Energy,Tieling Power Plant,2019,1,21.08
+P01831,Tieling,Liaoning,Shenyang Jinshan Energy,Tieling Power Plant,2019,2,19.19
+P01832,Tieling,Liaoning,Shenyang Jinshan Energy,Tieling Power Plant,2019,3,31.77
+P01833,Tieling,Liaoning,Shenyang Jinshan Energy,Tieling Power Plant,2019,4,27.71
+P01834,Tieling,Liaoning,Shenyang Jinshan Energy,Tieling Power Plant,2020,1,19.29
+P01835,Tieling,Liaoning,Shenyang Jinshan Energy,Tieling Power Plant,2020,2,20.91
+P01836,Tieling,Liaoning,Shenyang Jinshan Energy,Tieling Power Plant,2020,3,30.53
+P01745,Tongling,Anhui,GD Power Development,Tongling Power Plant,2014,1,18.58
+P01746,Tongling,Anhui,GD Power Development,Tongling Power Plant,2014,2,14.42
+P01747,Tongling,Anhui,GD Power Development,Tongling Power Plant,2014,3,17.84
+P01748,Tongling,Anhui,GD Power Development,Tongling Power Plant,2014,4,18.8
+P01749,Tongling,Anhui,GD Power Development,Tongling Power Plant,2015,1,15.05
+P01750,Tongling,Anhui,GD Power Development,Tongling Power Plant,2015,2,15.34
+P01751,Tongling,Anhui,GD Power Development,Tongling Power Plant,2015,3,15.26
+P01752,Tongling,Anhui,GD Power Development,Tongling Power Plant,2015,4,17.55
+P01753,Tongling,Anhui,GD Power Development,Tongling Power Plant,2016,1,16.27
+P01754,Tongling,Anhui,GD Power Development,Tongling Power Plant,2016,2,14.21
+P01755,Tongling,Anhui,GD Power Development,Tongling Power Plant,2016,3,15.6
+P01756,Tongling,Anhui,GD Power Development,Tongling Power Plant,2016,4,14.55
+P01757,Tongling,Anhui,GD Power Development,Tongling Power Plant,2017,1,14.03
+P01758,Tongling,Anhui,GD Power Development,Tongling Power Plant,2017,2,14.17
+P01759,Tongling,Anhui,GD Power Development,Tongling Power Plant,2017,3,14.8
+P01760,Tongling,Anhui,GD Power Development,Tongling Power Plant,2017,4,14.86
+P01761,Tongling,Anhui,GD Power Development,Tongling Power Plant,2018,1,15.73
+P01762,Tongling,Anhui,GD Power Development,Tongling Power Plant,2018,2,13.61
+P01763,Tongling,Anhui,GD Power Development,Tongling Power Plant,2018,3,18.5
+P01764,Tongling,Anhui,GD Power Development,Tongling Power Plant,2018,4,13.88
+P01765,Tongling,Anhui,GD Power Development,Tongling Power Plant,2019,1,15.22
+P01766,Tongling,Anhui,GD Power Development,Tongling Power Plant,2019,2,15.51
+P01767,Tongling,Anhui,GD Power Development,Tongling Power Plant,2019,3,13.02
+P01768,Tongling,Anhui,GD Power Development,Tongling Power Plant,2019,4,16.65
+P01769,Tongling,Anhui,GD Power Development,Tongling Power Plant,2020,1,12.61
+P01770,Tongling,Anhui,GD Power Development,Tongling Power Plant,2020,2,17.02
+P01771,Tongling,Anhui,GD Power Development,Tongling Power Plant,2020,3,12.74
+P01772,Tongling,Anhui,GD Power Development,Tongling Power Plant,2020,4,14.1
+P01773,Tongling,Anhui,GD Power Development,Tongling Power Plant,2021,1,13.45
+P01774,Tongling,Anhui,GD Power Development,Tongling Power Plant,2021,2,13.43
+P01775,Tongling,Anhui,GD Power Development,Tongling Power Plant,2021,3,19.64
+P01776,Tongling,Anhui,GD Power Development,Tongling Power Plant,2021,4,17.35
+P03036,Yinchuan,Ningxia,Beijing Jingneng Power,Ningdong Power Plant,2014,1,20.43
+P03045,Yinchuan,Ningxia,Beijing Jingneng Power,Ningdong Power Plant,2014,2,19.79
+P03054,Yinchuan,Ningxia,Beijing Jingneng Power,Ningdong Power Plant,2014,3,10.57
+P03064,Yinchuan,Ningxia,Beijing Jingneng Power,Ningdong Power Plant,2014,4,24.22
+P03074,Yinchuan,Ningxia,Beijing Jingneng Power,Ningdong Power Plant,2015,1,16.05
+P03085,Yinchuan,Ningxia,Beijing Jingneng Power,Ningdong Power Plant,2015,2,16.51
+P03096,Yinchuan,Ningxia,Beijing Jingneng Power,Ningdong Power Plant,2015,3,19.33
+P03103,Yinchuan,Ningxia,Beijing Jingneng Power,Ningdong Power Plant,2015,4,24.58
+P03110,Yinchuan,Ningxia,Beijing Jingneng Power,Ningdong Power Plant,2016,1,15.15
+P03117,Yinchuan,Ningxia,Beijing Jingneng Power,Ningdong Power Plant,2016,2,17.06
+P03124,Yinchuan,Ningxia,Beijing Jingneng Power,Ningdong Power Plant,2016,3,19.32
+P03131,Yinchuan,Ningxia,Beijing Jingneng Power,Ningdong Power Plant,2016,4,17.25
+P03143,Yinchuan,Ningxia,Beijing Jingneng Power,Ningdong Power Plant,2017,1,19.02
+P03158,Yinchuan,Ningxia,Beijing Jingneng Power,Ningdong Power Plant,2017,2,14.01
+P03173,Yinchuan,Ningxia,Beijing Jingneng Power,Ningdong Power Plant,2017,3,21.66
+P03195,Yinchuan,Ningxia,Beijing Jingneng Power,Ningdong Power Plant,2017,4,21.55
+P03205,Yinchuan,Ningxia,Beijing Jingneng Power,Ningdong Power Plant,2018,1,14.56
+P03221,Yinchuan,Ningxia,Beijing Jingneng Power,Ningdong Power Plant,2018,2,11.41
+P03236,Yinchuan,Ningxia,Beijing Jingneng Power,Ningdong Power Plant,2018,3,18.49
+P01810,Xilingol,Inner Mongolia,Shenyang Jinshan Energy,Baiyinhua Jinshan Power Plant,2018,3,19.77
+P01811,Xilingol,Inner Mongolia,Shenyang Jinshan Energy,Baiyinhua Jinshan Power Plant,2018,4,14.83
+P01812,Xilingol,Inner Mongolia,Shenyang Jinshan Energy,Baiyinhua Jinshan Power Plant,2019,1,11.93
+P01813,Xilingol,Inner Mongolia,Shenyang Jinshan Energy,Baiyinhua Jinshan Power Plant,2019,2,15.0
+P01814,Xilingol,Inner Mongolia,Shenyang Jinshan Energy,Baiyinhua Jinshan Power Plant,2019,3,19.87
+P01815,Xilingol,Inner Mongolia,Shenyang Jinshan Energy,Baiyinhua Jinshan Power Plant,2019,4,13.98
+P01816,Xilingol,Inner Mongolia,Shenyang Jinshan Energy,Baiyinhua Jinshan Power Plant,2020,1,11.25
+P01817,Xilingol,Inner Mongolia,Shenyang Jinshan Energy,Baiyinhua Jinshan Power Plant,2020,2,13.89
+P01818,Xilingol,Inner Mongolia,Shenyang Jinshan Energy,Baiyinhua Jinshan Power Plant,2020,3,17.36
+P02753,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2011,1,17.9
+P02754,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2011,2,22.5
+P02755,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2011,3,30.67
+P02756,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2011,4,41.03
+P01620,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2012,1,34.71
+P01621,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2012,2,30.45
+P01622,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2012,3,45.89
+P01623,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2012,4,52.95
+P01624,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2013,1,48.33
+P01625,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2013,2,51.11
+P01626,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2013,3,51.8
+P01627,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2013,4,40.21
+P01628,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2014,1,44.91
+P01629,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2014,2,39.01
+P01630,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2014,3,39.79
+P01631,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2014,4,47.2
+P01632,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2015,1,37.83
+P01633,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2015,2,39.01
+P01634,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2015,3,41.71
+P01635,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2015,4,43.35
+P01636,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2016,1,32.09
+P01637,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2016,2,41.15
+P01638,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2016,3,44.17
+P01639,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2016,4,45.47
+P01640,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2017,1,44.89
+P01641,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2017,2,38.09
+P01642,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2017,3,41.47
+P01643,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2017,4,24.89
+P01644,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2018,1,25.12
+P01645,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2018,2,29.41
+P01646,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2018,3,31.27
+P01647,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2018,4,31.31
+P01648,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2019,1,26.54
+P01649,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2019,2,28.95
+P01650,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2019,3,26.99
+P01651,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2019,4,32.27
+P01652,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2020,1,22.76
+P01653,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2020,2,31.84
+P01654,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2020,3,28.68
+P01655,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2020,4,26.49
+P01656,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2021,1,29.38
+P01657,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2021,2,34.7
+P01658,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2021,3,30.11
+P01659,Zhenjiang,Jiangsu,GD Power Development,Jianbi Power Plant,2021,4,25.73
+P03149,Changzhi,Shanxi,Beijing Jingneng Power,Zhangshan Power Plant,2017,1,13.6
+P03164,Changzhi,Shanxi,Beijing Jingneng Power,Zhangshan Power Plant,2017,2,15.43
+P03179,Changzhi,Shanxi,Beijing Jingneng Power,Zhangshan Power Plant,2017,3,22.01
+P03201,Changzhi,Shanxi,Beijing Jingneng Power,Zhangshan Power Plant,2017,4,20.02
+P03211,Changzhi,Shanxi,Beijing Jingneng Power,Zhangshan Power Plant,2018,1,17.89
+P03227,Changzhi,Shanxi,Beijing Jingneng Power,Zhangshan Power Plant,2018,2,20.29
+P03242,Changzhi,Shanxi,Beijing Jingneng Power,Zhangshan Power Plant,2018,3,26.23
+P01837,Fuxin,Liaoning,Shenyang Jinshan Energy,Fuxin Jinshan Power Plant,2018,3,7.83
+P01838,Fuxin,Liaoning,Shenyang Jinshan Energy,Fuxin Jinshan Power Plant,2018,4,3.88
+P01839,Fuxin,Liaoning,Shenyang Jinshan Energy,Fuxin Jinshan Power Plant,2019,1,3.92
+P01840,Fuxin,Liaoning,Shenyang Jinshan Energy,Fuxin Jinshan Power Plant,2019,2,2.15
+P01841,Fuxin,Liaoning,Shenyang Jinshan Energy,Fuxin Jinshan Power Plant,2019,3,1.85
+P01842,Fuxin,Liaoning,Shenyang Jinshan Energy,Fuxin Jinshan Power Plant,2019,4,1.58
+P01843,Fuxin,Liaoning,Shenyang Jinshan Energy,Fuxin Jinshan Power Plant,2020,1,1.35
+P01844,Fuxin,Liaoning,Shenyang Jinshan Energy,Fuxin Jinshan Power Plant,2020,2,1.9
+P01845,Fuxin,Liaoning,Shenyang Jinshan Energy,Fuxin Jinshan Power Plant,2020,3,2.0
+P02713,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2011,1,5.48
+P02714,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2011,2,4.54
+P02715,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2011,3,4.97
+P02716,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2011,4,4.5
+P01165,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2012,1,4.39
+P01166,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2012,2,3.81
+P01167,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2012,3,3.65
+P01168,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2012,4,4.38
+P01169,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2013,1,6.27
+P01170,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2013,2,8.26
+P01171,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2013,3,7.21
+P01172,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2013,4,10.96
+P01173,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2014,1,8.9
+P01174,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2014,2,8.85
+P01175,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2014,3,8.01
+P01176,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2014,4,9.12
+P01177,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2015,1,8.73
+P01178,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2015,2,8.51
+P01179,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2015,3,7.34
+P01180,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2015,4,5.82
+P01181,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2016,1,4.77
+P01182,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2016,2,7.95
+P01183,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2016,3,7.91
+P01184,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2016,4,5.95
+P01185,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2017,1,6.95
+P01186,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2017,2,5.79
+P01187,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2017,3,5.42
+P01188,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2017,4,6.92
+P01189,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2018,1,5.94
+P01190,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2018,2,4.16
+P01191,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2018,3,4.97
+P01192,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2018,4,5.93
+P01193,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2019,1,6.31
+P01194,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2019,2,4.85
+P01195,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2019,3,6.88
+P01196,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2019,4,8.18
+P01197,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2020,1,9.4
+P01198,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2020,2,5.2
+P01199,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2020,3,6.56
+P01200,Aksu,Xinjiang,GD Power Development,Kuqa Power Plant,2020,4,8.91
+P02908,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2008,4,13.98
+P02931,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2009,1,15.19
+P02954,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2009,2,13.85
+P02964,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2009,3,14.0
+P03003,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2009,4,14.78
+P02611,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2010,1,15.91
+P02612,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2010,2,15.0
+P02613,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2010,3,14.29
+P02614,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2010,4,16.3
+P02615,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2011,1,17.34
+P02616,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2011,2,14.09
+P02617,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2011,3,15.55
+P02618,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2011,4,15.42
+P01978,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2012,1,17.3
+P01979,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2012,2,15.13
+P01980,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2012,3,14.22
+P01981,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2012,4,15.65
+P01982,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2014,1,17.68
+P01983,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2014,2,15.25
+P01984,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2014,3,18.08
+P01985,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2014,4,17.84
+P01986,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2015,1,15.35
+P01987,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2015,2,12.82
+P01988,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2015,3,17.76
+P01989,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2015,4,16.21
+P01990,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2016,1,16.85
+P01991,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2016,2,12.95
+P01992,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2016,3,15.7
+P01993,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2016,4,15.94
+P01994,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2017,1,16.4
+P01995,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2017,2,11.73
+P01996,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2017,3,18.06
+P01997,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2017,4,16.18
+P01998,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2018,1,16.8
+P01999,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2018,2,16.35
+P02000,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2018,3,18.71
+P02001,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2018,4,13.17
+P02002,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2019,1,15.48
+P02003,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2019,2,11.83
+P02004,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2019,3,15.04
+P02005,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2019,4,13.62
+P02006,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2020,1,14.63
+P02007,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2020,2,10.73
+P02008,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2020,3,14.86
+P02009,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2020,4,13.05
+P02010,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2021,1,14.07
+P02011,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2021,2,13.22
+P02012,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2021,3,16.08
+P02013,Qingdao,Shandong,Huadian Power International,Qingdao Power Plant,2021,4,14.25
+P01789,Ma'anshan,Anhui,GD Power Development,Ma'anshan Power Plant,2019,1,16.8
+P01790,Ma'anshan,Anhui,GD Power Development,Ma'anshan Power Plant,2019,2,13.21
+P01791,Ma'anshan,Anhui,GD Power Development,Ma'anshan Power Plant,2019,3,14.74
+P01792,Ma'anshan,Anhui,GD Power Development,Ma'anshan Power Plant,2019,4,14.37
+P01793,Ma'anshan,Anhui,GD Power Development,Ma'anshan Power Plant,2020,1,11.14
+P01794,Ma'anshan,Anhui,GD Power Development,Ma'anshan Power Plant,2020,2,13.95
+P01795,Ma'anshan,Anhui,GD Power Development,Ma'anshan Power Plant,2020,3,13.46
+P01796,Ma'anshan,Anhui,GD Power Development,Ma'anshan Power Plant,2020,4,13.75
+P01797,Ma'anshan,Anhui,GD Power Development,Ma'anshan Power Plant,2021,1,14.31
+P01798,Ma'anshan,Anhui,GD Power Development,Ma'anshan Power Plant,2021,2,13.46
+P01799,Ma'anshan,Anhui,GD Power Development,Ma'anshan Power Plant,2021,3,16.57
+P01800,Ma'anshan,Anhui,GD Power Development,Ma'anshan Power Plant,2021,4,16.29
+P00282,Qiqihar,Heilongjiang,Huadian Energy,Fulaerji Power Plant,2016,1,7.16
+P00283,Qiqihar,Heilongjiang,Huadian Energy,Fulaerji Power Plant,2016,2,10.29
+P00284,Qiqihar,Heilongjiang,Huadian Energy,Fulaerji Power Plant,2016,3,16.35
+P00285,Qiqihar,Heilongjiang,Huadian Energy,Fulaerji Power Plant,2016,4,13.33
+P00286,Qiqihar,Heilongjiang,Huadian Energy,Fulaerji Power Plant,2017,1,8.22
+P00287,Qiqihar,Heilongjiang,Huadian Energy,Fulaerji Power Plant,2017,2,14.23
+P00288,Qiqihar,Heilongjiang,Huadian Energy,Fulaerji Power Plant,2017,3,14.24
+P00289,Qiqihar,Heilongjiang,Huadian Energy,Fulaerji Power Plant,2017,4,11.21
+P00290,Qiqihar,Heilongjiang,Huadian Energy,Fulaerji Power Plant,2018,1,9.54
+P00291,Qiqihar,Heilongjiang,Huadian Energy,Fulaerji Power Plant,2018,2,14.54
+P00292,Qiqihar,Heilongjiang,Huadian Energy,Fulaerji Power Plant,2018,3,9.47
+P00293,Qiqihar,Heilongjiang,Huadian Energy,Fulaerji Power Plant,2018,4,11.3
+P00294,Qiqihar,Heilongjiang,Huadian Energy,Fulaerji Power Plant,2019,1,9.18
+P00295,Qiqihar,Heilongjiang,Huadian Energy,Fulaerji Power Plant,2019,2,16.59
+P00296,Qiqihar,Heilongjiang,Huadian Energy,Fulaerji Power Plant,2019,3,14.34
+P00297,Qiqihar,Heilongjiang,Huadian Energy,Fulaerji Power Plant,2019,4,14.02
+P00298,Qiqihar,Heilongjiang,Huadian Energy,Fulaerji Power Plant,2020,1,6.64
+P00299,Qiqihar,Heilongjiang,Huadian Energy,Fulaerji Power Plant,2020,2,15.93
+P00300,Qiqihar,Heilongjiang,Huadian Energy,Fulaerji Power Plant,2020,3,14.46
